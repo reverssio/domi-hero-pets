@@ -1,0 +1,885 @@
+{
+  "schema": 1,
+  "id": "domi-ochre",
+  "name": "Ochre",
+  "author": "reverssio",
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-ochre",
+  "description": "Ochre is a hoopoe who maps every bend in the trail. Watch the tip of that long bill dot a map while you work. In Sky Atlas, a flick of the crest draws a route in the air.",
+  "pixelArt": false,
+  "scale": 1,
+  "canvas": {
+    "w": 160,
+    "h": 160
+  },
+  "anchor": {
+    "x": 80,
+    "baseline": 138.75
+  },
+  "contentBox": {
+    "x": 8,
+    "y": 7,
+    "w": 141,
+    "h": 134
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 1240
+        },
+        {
+          "i": 1,
+          "ms": 410
+        },
+        {
+          "i": 2,
+          "ms": 460
+        },
+        {
+          "i": 1,
+          "ms": 325
+        },
+        {
+          "i": 3,
+          "ms": 105
+        },
+        {
+          "i": 0,
+          "ms": 480
+        }
+      ]
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 520
+        },
+        {
+          "i": 1,
+          "ms": 240
+        },
+        {
+          "i": 2,
+          "ms": 640
+        },
+        {
+          "i": 1,
+          "ms": 310
+        }
+      ]
+    },
+    "working": {
+      "sheet": "working.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 175
+        },
+        {
+          "i": 1,
+          "ms": 175
+        },
+        {
+          "i": 2,
+          "ms": 175
+        },
+        {
+          "i": 3,
+          "ms": 175
+        },
+        {
+          "i": 4,
+          "ms": 175
+        },
+        {
+          "i": 5,
+          "ms": 175
+        }
+      ]
+    },
+    "juggling": {
+      "sheet": "juggling.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 3,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 120
+        },
+        {
+          "i": 1,
+          "ms": 120
+        },
+        {
+          "i": 2,
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 120
+        },
+        {
+          "i": 4,
+          "ms": 120
+        },
+        {
+          "i": 5,
+          "ms": 120
+        },
+        {
+          "i": 6,
+          "ms": 120
+        },
+        {
+          "i": 7,
+          "ms": 120
+        },
+        {
+          "i": 8,
+          "ms": 120
+        }
+      ]
+    },
+    "sweeping": {
+      "sheet": "sweeping.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 195
+        },
+        {
+          "i": 1,
+          "ms": 195
+        },
+        {
+          "i": 2,
+          "ms": 195
+        },
+        {
+          "i": 1,
+          "ms": 195
+        }
+      ]
+    },
+    "notification": {
+      "sheet": "notification.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 640
+        },
+        {
+          "i": 1,
+          "ms": 410
+        },
+        {
+          "i": 0,
+          "ms": 600
+        },
+        {
+          "i": 2,
+          "ms": 410
+        }
+      ]
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 130
+        },
+        {
+          "i": 1,
+          "ms": 145
+        },
+        {
+          "i": 2,
+          "ms": 720
+        },
+        {
+          "i": 1,
+          "ms": 180
+        },
+        {
+          "i": 0,
+          "ms": 210
+        }
+      ]
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 200
+        },
+        {
+          "i": 1,
+          "ms": 160
+        },
+        {
+          "i": 2,
+          "ms": 150
+        },
+        {
+          "i": 1,
+          "ms": 150
+        },
+        {
+          "i": 0,
+          "ms": 620
+        }
+      ]
+    },
+    "sleeping": {
+      "sheet": "sleeping.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 850
+        },
+        {
+          "i": 1,
+          "ms": 760
+        },
+        {
+          "i": 0,
+          "ms": 900
+        },
+        {
+          "i": 2,
+          "ms": 730
+        }
+      ]
+    },
+    "waking": {
+      "sheet": "waking.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 180
+        },
+        {
+          "i": 1,
+          "ms": 190
+        },
+        {
+          "i": 2,
+          "ms": 450
+        },
+        {
+          "i": 3,
+          "ms": 210
+        },
+        {
+          "i": 4,
+          "ms": 330
+        }
+      ]
+    },
+    "tapLeft": {
+      "sheet": "tapLeft.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 95
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 2,
+          "ms": 180
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 0,
+          "ms": 120
+        }
+      ]
+    },
+    "tapRight": {
+      "sheet": "tapRight.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 95
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 2,
+          "ms": 180
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 0,
+          "ms": 120
+        }
+      ]
+    },
+    "tickle": {
+      "sheet": "tickle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 107
+        },
+        {
+          "i": 1,
+          "ms": 107
+        },
+        {
+          "i": 0,
+          "ms": 107
+        },
+        {
+          "i": 2,
+          "ms": 107
+        },
+        {
+          "i": 0,
+          "ms": 107
+        },
+        {
+          "i": 1,
+          "ms": 107
+        },
+        {
+          "i": 0,
+          "ms": 107
+        },
+        {
+          "i": 2,
+          "ms": 107
+        },
+        {
+          "i": 0,
+          "ms": 107
+        }
+      ]
+    },
+    "annoyed": {
+      "sheet": "annoyed.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 140
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 150
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 0,
+          "ms": 450
+        }
+      ]
+    },
+    "drag": {
+      "sheet": "drag.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 130
+        },
+        {
+          "i": 1,
+          "ms": 130
+        },
+        {
+          "i": 0,
+          "ms": 130
+        },
+        {
+          "i": 2,
+          "ms": 130
+        }
+      ]
+    },
+    "walk": {
+      "sheet": "walk.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 108
+        },
+        {
+          "i": 1,
+          "ms": 108
+        },
+        {
+          "i": 2,
+          "ms": 108
+        },
+        {
+          "i": 3,
+          "ms": 108
+        },
+        {
+          "i": 4,
+          "ms": 108
+        },
+        {
+          "i": 5,
+          "ms": 108
+        },
+        {
+          "i": 6,
+          "ms": 108
+        },
+        {
+          "i": 7,
+          "ms": 108
+        }
+      ]
+    },
+    "dance": {
+      "sheet": "dance.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 140
+        },
+        {
+          "i": 1,
+          "ms": 140
+        },
+        {
+          "i": 2,
+          "ms": 140
+        },
+        {
+          "i": 1,
+          "ms": 140
+        },
+        {
+          "i": 0,
+          "ms": 140
+        },
+        {
+          "i": 3,
+          "ms": 140
+        },
+        {
+          "i": 4,
+          "ms": 140
+        },
+        {
+          "i": 3,
+          "ms": 140
+        }
+      ]
+    },
+    "eat": {
+      "sheet": "eat.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 330
+        },
+        {
+          "i": 1,
+          "ms": 135
+        },
+        {
+          "i": 2,
+          "ms": 190
+        },
+        {
+          "i": 3,
+          "ms": 115
+        },
+        {
+          "i": 4,
+          "ms": 115
+        },
+        {
+          "i": 5,
+          "ms": 170
+        },
+        {
+          "i": 6,
+          "ms": 285
+        },
+        {
+          "i": 7,
+          "ms": 400
+        }
+      ]
+    },
+    "special": {
+      "sheet": "special.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 3,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 120
+        },
+        {
+          "i": 1,
+          "ms": 190
+        },
+        {
+          "i": 2,
+          "ms": 125
+        },
+        {
+          "i": 3,
+          "ms": 120
+        },
+        {
+          "i": 4,
+          "ms": 120
+        },
+        {
+          "i": 5,
+          "ms": 120
+        },
+        {
+          "i": 6,
+          "ms": 120
+        },
+        {
+          "i": 7,
+          "ms": 240
+        },
+        {
+          "i": 8,
+          "ms": 385
+        },
+        {
+          "i": 9,
+          "ms": 120
+        },
+        {
+          "i": 10,
+          "ms": 125
+        },
+        {
+          "i": 11,
+          "ms": 125
+        },
+        {
+          "i": 0,
+          "ms": 200
+        }
+      ]
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "juggling": [
+      "juggling"
+    ],
+    "sweeping": [
+      "sweeping"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "error": [
+      "error"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "waking": [
+      "waking"
+    ]
+  },
+  "reactions": {
+    "tapLeft": "tapLeft",
+    "tapRight": "tapRight",
+    "tickle": "tickle",
+    "annoyed": "annoyed",
+    "drag": "drag"
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "right"
+  },
+  "antigem": {
+    "emoji": "🧭",
+    "tag": "Compass hoopoe",
+    "treat": "🍒",
+    "about": "Ochre hates shortcuts. How else will we find out where that creek goes?",
+    "special": {
+      "name": "Sky Atlas",
+      "anim": "special",
+      "emoji": "🧭",
+      "line": "The long way goes past the falls."
+    },
+    "motion": {
+      "bob": 0,
+      "breathe": 0,
+      "tilt": 0.17,
+      "squash": 0.13,
+      "spin": false,
+      "shadow": 0.18,
+      "size": 1
+    },
+    "lines": {
+      "hello": [
+        "Ever been down that little path by the creek?"
+      ],
+      "name": [
+        "I'm Ochre. I draw the maps for Domi."
+      ],
+      "work": [
+        "Let me pencil this in."
+      ],
+      "waiting": [
+        "Which way from here? {chat} needs your answer."
+      ],
+      "done": [
+        "Found it! I marked the spot."
+      ],
+      "error": [
+        "My compass cracked. Where did we last turn?"
+      ],
+      "wake": [
+        "Did we pass the old bridge?"
+      ],
+      "nap": [
+        "I'll sleep under the map."
+      ],
+      "bye": [
+        "Meet you at the bend."
+      ],
+      "eat": [
+        "I marked this berry bush last spring."
+      ],
+      "dance": [
+        "Two hops east, one hop west."
+      ]
+    },
+    "version": 1,
+    "moves": {
+      "dance": "dance",
+      "eat": "eat",
+      "special": "special"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-rivet",
+  "name": "Rivet",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "license": "CC-BY-4.0",
+  "description": "Rivet keeps watch with a clock built into his shell. Try Borrowed Second in a rain shower. The drops hang in midair long enough for him to wink at you.",
+  "emoji": "🐢",
+  "tags": ["tortoise", "clockwork", "guard"]
+}

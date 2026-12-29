@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-ochre",
+  "name": "Ochre",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "license": "CC-BY-4.0",
+  "description": "Ochre is a hoopoe who maps every bend in the trail. Watch the tip of that long bill dot a map while you work. In Sky Atlas, a flick of the crest draws a route in the air.",
+  "emoji": "🧭",
+  "tags": ["hoopoe", "compass", "mapmaker"]
+}

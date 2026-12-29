@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-tavi",
+  "name": "Tavi",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "license": "CC-BY-4.0",
+  "description": "Tavi races the rain to get your letters home dry. This storm-kite fox can stamp a letter with one paw and juggle three more. Try Tailwind and watch what the wind folds up.",
+  "emoji": "🦊",
+  "tags": ["fox", "kite", "courier"]
+}
