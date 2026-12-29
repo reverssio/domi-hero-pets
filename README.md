@@ -13,7 +13,9 @@ The built-in store stays available. To check for changes, tap **Refresh** and lo
 ## Companions
 
 <!-- pets:start -->
-No pets have been published yet.
+| Preview | Companion | Description | Version |
+|---|---|---|---|
+| <img src="pets/domi-wick/preview.png" width="64" alt=""> | [Wick](dist/domi-wick.zip) | Wick is a lantern moth who&#x27;s a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home. | 1.0.0 |
 <!-- pets:end -->
 
 For a manual install, download the ZIP from the table and open **Settings → Pets → Import a pack**. Use the store link above if you want Domi to track updates. If you see **Get this one**, a pet with that ID already came from another source. Check which one you want to keep before replacing it.

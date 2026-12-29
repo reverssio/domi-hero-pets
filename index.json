@@ -1,0 +1,58 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "reverssio/domi-hero-pets",
+  "name": "Domi hero pets",
+  "description": "Original animal companions for Domi.",
+  "pets": [
+    {
+      "id": "domi-wick",
+      "name": "Wick",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Wick is a lantern moth who's a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home.",
+      "emoji": "🏮",
+      "tags": [
+        "moth",
+        "lantern",
+        "scout"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-wick",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 116,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-wick/preview.png",
+      "preview_commit": "86fac4554fa8d0b03679b261a3728879c17fa512",
+      "preview_sha256": "6b34a6eeff9e426ffb8dbe965998746ca136d0885849e7641436aa059166fcc0",
+      "zip": "dist/domi-wick.zip",
+      "commit": "86fac4554fa8d0b03679b261a3728879c17fa512",
+      "sha256": "94282a85c5cf8b291031fac1a4a6f18c6796ed9a949077e8fb960ab1ad36471f",
+      "size": 1584249
+    }
+  ]
+}
