@@ -8,7 +8,7 @@
     {
       "id": "domi-wick",
       "name": "Wick",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "authors": [
         {
           "name": "reverssio",
@@ -50,9 +50,9 @@
       "preview_commit": "86fac4554fa8d0b03679b261a3728879c17fa512",
       "preview_sha256": "6b34a6eeff9e426ffb8dbe965998746ca136d0885849e7641436aa059166fcc0",
       "zip": "dist/domi-wick.zip",
-      "commit": "86fac4554fa8d0b03679b261a3728879c17fa512",
-      "sha256": "94282a85c5cf8b291031fac1a4a6f18c6796ed9a949077e8fb960ab1ad36471f",
-      "size": 1584249
+      "commit": "e9e6868f3a22d0ca73bbf60cd34ddbe99bef0b2f",
+      "sha256": "31165821c89c2d549fef3543ac1801db05f1a587318d9eeb8fe59edc1a264a63",
+      "size": 1584318
     }
   ]
 }
