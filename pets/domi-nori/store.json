@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-nori",
+  "name": "Nori",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "license": "CC-BY-4.0",
+  "description": "Nori is a tide-glass otter who hums while she mends things. When a chat needs you, she listens for your answer in a shell. Watch the bubble close around a crack in her glass during Sea Stitch.",
+  "emoji": "🦦",
+  "tags": ["otter", "tide glass", "healer"]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-burr",
+  "name": "Burr",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "license": "CC-BY-4.0",
+  "description": "Burr grows moss on his shoulders and grumbles when you step on the seedlings. His Bramble Bank weaves a little shield out of roots.",
+  "emoji": "🦡",
+  "tags": ["badger", "moss", "gardener"]
+}
