@@ -43,7 +43,8 @@
         "Wick. I scout ahead for Domi."
       ],
       "work": [
-        "I'll light this bit."
+        "I'll light this bit.",
+        "Pass me the little brass lamp."
       ],
       "waiting": [
         "A letter from {chat}. Can you take it?"
@@ -55,7 +56,8 @@
         "My light went out. Let me check the wick."
       ],
       "wake": [
-        "I heard wings. Oh. Mine."
+        "I heard wings. Oh. Mine.",
+        "Is it dusk yet?"
       ],
       "nap": [
         "Keep a light on for me?"

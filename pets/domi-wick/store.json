@@ -2,7 +2,7 @@
   "$schema": "../../schema/store.schema.json",
   "id": "domi-wick",
   "name": "Wick",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [{"name": "reverssio", "github": "reverssio"}],
   "license": "CC-BY-4.0",
   "description": "Wick is a lantern moth who's a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home.",

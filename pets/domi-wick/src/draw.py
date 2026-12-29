@@ -220,9 +220,9 @@ def request():
             special=dict(name='Lantern Trail',anim='special',emoji='🏮',line='Step where the light lands.'),
             motion=dict(bob=0,breathe=0,tilt=.17,squash=.13,spin=False,shadow=.18,size=1),
             lines=dict(hello=['Is it dark in here, or is it just me?'],name=["Wick. I scout ahead for Domi."],
-                       work=["I'll light this bit."],waiting=['A letter from {chat}. Can you take it?'],
+                       work=["I'll light this bit.", "Pass me the little brass lamp."],waiting=['A letter from {chat}. Can you take it?'],
                        done=['Made it! You can put the lantern down.'],error=['My light went out. Let me check the wick.'],
-                       wake=['I heard wings. Oh. Mine.'],nap=['Keep a light on for me?'],bye=['See you at the next bend.'],
+                       wake=['I heard wings. Oh. Mine.', 'Is it dusk yet?'],nap=['Keep a light on for me?'],bye=['See you at the next bend.'],
                        eat=['A drop of honey for the road.'],dance=['I learned this step from a firefly.'])))
 
 if __name__=='__main__':
