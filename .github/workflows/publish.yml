@@ -1,0 +1,43 @@
+name: Publish Domi heroes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - pets/**
+      - dist/**
+      - tools/**
+      - index.json
+      - README.md
+      - .github/workflows/publish.yml
+
+concurrency:
+  group: hero-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main' && github.repository == 'reverssio/domi-hero-pets'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Validate the packs
+        run: python3 tools/build.py --check
+      - name: Commit any changed downloads before pinning their revisions
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 tools/build.py --zips
+          if [ -d dist ]; then git add -- dist; fi
+          if ! git diff --cached --quiet; then git commit -m 'Refresh hero downloads'; fi
+      - name: Publish the store and the README together
+        run: |
+          python3 tools/build.py --index
+          git add -- index.json README.md
+          if ! git diff --cached --quiet; then git commit -m 'Pin hero downloads and previews'; fi
+          git push origin HEAD:main

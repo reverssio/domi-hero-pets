@@ -1,0 +1,564 @@
+{
+  "scale": 1,
+  "pixel_art": false,
+  "anchor": {
+    "x": 80,
+    "baseline": 137.5
+  },
+  "contentBox": {
+    "x": 8,
+    "y": 12,
+    "w": 144,
+    "h": 126
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "front"
+  },
+  "antigem": {
+    "emoji": "🏮",
+    "tag": "Lantern moth",
+    "treat": "🍯",
+    "about": "Wick carries a lantern even at noon. You never know when a tunnel will turn up.",
+    "special": {
+      "name": "Lantern Trail",
+      "anim": "special",
+      "emoji": "🏮",
+      "line": "Step where the light lands."
+    },
+    "motion": {
+      "bob": 0,
+      "breathe": 0,
+      "tilt": 0.17,
+      "squash": 0.13,
+      "spin": false,
+      "shadow": 0.18,
+      "size": 1
+    },
+    "lines": {
+      "hello": [
+        "Is it dark in here, or is it just me?"
+      ],
+      "name": [
+        "Wick. I scout ahead for Domi."
+      ],
+      "work": [
+        "I'll light this bit."
+      ],
+      "waiting": [
+        "A letter from {chat}. Can you take it?"
+      ],
+      "done": [
+        "Made it! You can put the lantern down."
+      ],
+      "error": [
+        "My light went out. Let me check the wick."
+      ],
+      "wake": [
+        "I heard wings. Oh. Mine."
+      ],
+      "nap": [
+        "Keep a light on for me?"
+      ],
+      "bye": [
+        "See you at the next bend."
+      ],
+      "eat": [
+        "A drop of honey for the road."
+      ],
+      "dance": [
+        "I learned this step from a firefly."
+      ]
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "frames/idle/00.png",
+        "frames/idle/01.png",
+        "frames/idle/02.png",
+        "frames/idle/03.png",
+        "frames/idle/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "ms": [
+        1240,
+        380,
+        420,
+        100,
+        470,
+        700
+      ],
+      "loop": true
+    },
+    "thinking": {
+      "frames": [
+        "frames/thinking/00.png",
+        "frames/thinking/01.png",
+        "frames/thinking/02.png",
+        "frames/thinking/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0
+      ],
+      "ms": [
+        500,
+        460,
+        130,
+        470,
+        410,
+        160
+      ],
+      "loop": true
+    },
+    "working": {
+      "frames": [
+        "frames/working/00.png",
+        "frames/working/01.png",
+        "frames/working/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "ms": [
+        155,
+        155,
+        155,
+        155,
+        155,
+        155
+      ],
+      "loop": true
+    },
+    "juggling": {
+      "frames": [
+        "frames/juggling/00.png",
+        "frames/juggling/01.png",
+        "frames/juggling/02.png",
+        "frames/juggling/03.png",
+        "frames/juggling/04.png",
+        "frames/juggling/05.png",
+        "frames/juggling/06.png",
+        "frames/juggling/07.png",
+        "frames/juggling/08.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ms": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true
+    },
+    "sweeping": {
+      "frames": [
+        "frames/sweeping/00.png",
+        "frames/sweeping/01.png",
+        "frames/sweeping/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "ms": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        160
+      ],
+      "loop": true
+    },
+    "notification": {
+      "frames": [
+        "frames/notification/00.png",
+        "frames/notification/01.png",
+        "frames/notification/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ms": [
+        600,
+        400,
+        620,
+        400
+      ],
+      "loop": true
+    },
+    "attention": {
+      "frames": [
+        "frames/attention/00.png",
+        "frames/attention/01.png",
+        "frames/attention/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "ms": [
+        125,
+        160,
+        740,
+        220,
+        460
+      ],
+      "loop": false
+    },
+    "error": {
+      "frames": [
+        "frames/error/00.png",
+        "frames/error/01.png",
+        "frames/error/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "ms": [
+        220,
+        185,
+        145,
+        630,
+        180
+      ],
+      "loop": false
+    },
+    "sleeping": {
+      "frames": [
+        "frames/sleeping/00.png",
+        "frames/sleeping/01.png",
+        "frames/sleeping/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ms": [
+        990,
+        680,
+        950,
+        700
+      ],
+      "loop": true
+    },
+    "waking": {
+      "frames": [
+        "frames/waking/00.png",
+        "frames/waking/01.png",
+        "frames/waking/02.png",
+        "frames/waking/03.png",
+        "frames/waking/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "ms": [
+        260,
+        150,
+        370,
+        180,
+        380
+      ],
+      "loop": false
+    },
+    "tapLeft": {
+      "frames": [
+        "frames/tapLeft/00.png",
+        "frames/tapLeft/01.png",
+        "frames/tapLeft/02.png",
+        "frames/tapLeft/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "ms": [
+        100,
+        115,
+        210,
+        130,
+        160
+      ],
+      "loop": false
+    },
+    "tapRight": {
+      "frames": [
+        "frames/tapRight/00.png",
+        "frames/tapRight/01.png",
+        "frames/tapRight/02.png",
+        "frames/tapRight/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "ms": [
+        100,
+        115,
+        210,
+        130,
+        160
+      ],
+      "loop": false
+    },
+    "tickle": {
+      "frames": [
+        "frames/tickle/00.png",
+        "frames/tickle/01.png",
+        "frames/tickle/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "ms": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "loop": false
+    },
+    "annoyed": {
+      "frames": [
+        "frames/annoyed/00.png",
+        "frames/annoyed/01.png",
+        "frames/annoyed/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "ms": [
+        160,
+        160,
+        190,
+        200,
+        400
+      ],
+      "loop": false
+    },
+    "drag": {
+      "frames": [
+        "frames/drag/00.png",
+        "frames/drag/01.png",
+        "frames/drag/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ms": [
+        155,
+        155,
+        155,
+        155
+      ],
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        "frames/walk/00.png",
+        "frames/walk/01.png",
+        "frames/walk/02.png",
+        "frames/walk/03.png",
+        "frames/walk/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        124,
+        124,
+        124,
+        124,
+        124,
+        124,
+        124,
+        124
+      ],
+      "loop": true
+    },
+    "dance": {
+      "frames": [
+        "frames/dance/00.png",
+        "frames/dance/01.png",
+        "frames/dance/02.png",
+        "frames/dance/03.png",
+        "frames/dance/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        142,
+        142,
+        142,
+        142,
+        142,
+        142,
+        142,
+        142
+      ],
+      "loop": true
+    },
+    "eat": {
+      "frames": [
+        "frames/eat/00.png",
+        "frames/eat/01.png",
+        "frames/eat/02.png",
+        "frames/eat/03.png",
+        "frames/eat/04.png",
+        "frames/eat/05.png",
+        "frames/eat/06.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ms": [
+        320,
+        140,
+        120,
+        210,
+        220,
+        110,
+        410
+      ],
+      "loop": false
+    },
+    "special": {
+      "frames": [
+        "frames/special/00.png",
+        "frames/special/01.png",
+        "frames/special/02.png",
+        "frames/special/03.png",
+        "frames/special/04.png",
+        "frames/special/05.png",
+        "frames/special/06.png",
+        "frames/special/07.png",
+        "frames/special/08.png",
+        "frames/special/09.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        0
+      ],
+      "ms": [
+        130,
+        120,
+        115,
+        145,
+        180,
+        300,
+        180,
+        140,
+        110,
+        110,
+        230
+      ],
+      "loop": false
+    }
+  }
+}

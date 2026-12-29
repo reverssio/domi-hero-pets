@@ -1,0 +1,881 @@
+{
+  "schema": 1,
+  "id": "domi-wick",
+  "name": "Wick",
+  "author": "reverssio",
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-wick",
+  "description": "Wick is a lantern moth who's a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home.",
+  "pixelArt": false,
+  "scale": 1,
+  "canvas": {
+    "w": 160,
+    "h": 160
+  },
+  "anchor": {
+    "x": 80,
+    "baseline": 137.5
+  },
+  "contentBox": {
+    "x": 8,
+    "y": 12,
+    "w": 144,
+    "h": 126
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 1240
+        },
+        {
+          "i": 1,
+          "ms": 380
+        },
+        {
+          "i": 2,
+          "ms": 420
+        },
+        {
+          "i": 3,
+          "ms": 100
+        },
+        {
+          "i": 4,
+          "ms": 470
+        },
+        {
+          "i": 1,
+          "ms": 700
+        }
+      ]
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 500
+        },
+        {
+          "i": 1,
+          "ms": 460
+        },
+        {
+          "i": 2,
+          "ms": 130
+        },
+        {
+          "i": 1,
+          "ms": 470
+        },
+        {
+          "i": 3,
+          "ms": 410
+        },
+        {
+          "i": 0,
+          "ms": 160
+        }
+      ]
+    },
+    "working": {
+      "sheet": "working.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 155
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 0,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 155
+        }
+      ]
+    },
+    "juggling": {
+      "sheet": "juggling.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 3,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 115
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 2,
+          "ms": 115
+        },
+        {
+          "i": 3,
+          "ms": 115
+        },
+        {
+          "i": 4,
+          "ms": 115
+        },
+        {
+          "i": 5,
+          "ms": 115
+        },
+        {
+          "i": 6,
+          "ms": 115
+        },
+        {
+          "i": 7,
+          "ms": 115
+        },
+        {
+          "i": 8,
+          "ms": 115
+        }
+      ]
+    },
+    "sweeping": {
+      "sheet": "sweeping.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 160
+        },
+        {
+          "i": 1,
+          "ms": 160
+        },
+        {
+          "i": 1,
+          "ms": 160
+        },
+        {
+          "i": 0,
+          "ms": 160
+        },
+        {
+          "i": 2,
+          "ms": 160
+        },
+        {
+          "i": 2,
+          "ms": 160
+        }
+      ]
+    },
+    "notification": {
+      "sheet": "notification.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 600
+        },
+        {
+          "i": 1,
+          "ms": 400
+        },
+        {
+          "i": 0,
+          "ms": 620
+        },
+        {
+          "i": 2,
+          "ms": 400
+        }
+      ]
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 125
+        },
+        {
+          "i": 1,
+          "ms": 160
+        },
+        {
+          "i": 2,
+          "ms": 740
+        },
+        {
+          "i": 1,
+          "ms": 220
+        },
+        {
+          "i": 0,
+          "ms": 460
+        }
+      ]
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 185
+        },
+        {
+          "i": 2,
+          "ms": 145
+        },
+        {
+          "i": 1,
+          "ms": 630
+        },
+        {
+          "i": 0,
+          "ms": 180
+        }
+      ]
+    },
+    "sleeping": {
+      "sheet": "sleeping.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 990
+        },
+        {
+          "i": 1,
+          "ms": 680
+        },
+        {
+          "i": 0,
+          "ms": 950
+        },
+        {
+          "i": 2,
+          "ms": 700
+        }
+      ]
+    },
+    "waking": {
+      "sheet": "waking.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 260
+        },
+        {
+          "i": 1,
+          "ms": 150
+        },
+        {
+          "i": 2,
+          "ms": 370
+        },
+        {
+          "i": 3,
+          "ms": 180
+        },
+        {
+          "i": 4,
+          "ms": 380
+        }
+      ]
+    },
+    "tapLeft": {
+      "sheet": "tapLeft.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 100
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 2,
+          "ms": 210
+        },
+        {
+          "i": 3,
+          "ms": 130
+        },
+        {
+          "i": 0,
+          "ms": 160
+        }
+      ]
+    },
+    "tapRight": {
+      "sheet": "tapRight.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 100
+        },
+        {
+          "i": 1,
+          "ms": 115
+        },
+        {
+          "i": 2,
+          "ms": 210
+        },
+        {
+          "i": 3,
+          "ms": 130
+        },
+        {
+          "i": 0,
+          "ms": 160
+        }
+      ]
+    },
+    "tickle": {
+      "sheet": "tickle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 0,
+          "ms": 110
+        }
+      ]
+    },
+    "annoyed": {
+      "sheet": "annoyed.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 160
+        },
+        {
+          "i": 1,
+          "ms": 160
+        },
+        {
+          "i": 0,
+          "ms": 190
+        },
+        {
+          "i": 2,
+          "ms": 200
+        },
+        {
+          "i": 0,
+          "ms": 400
+        }
+      ]
+    },
+    "drag": {
+      "sheet": "drag.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 155
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 0,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 155
+        }
+      ]
+    },
+    "walk": {
+      "sheet": "walk.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 124
+        },
+        {
+          "i": 1,
+          "ms": 124
+        },
+        {
+          "i": 2,
+          "ms": 124
+        },
+        {
+          "i": 1,
+          "ms": 124
+        },
+        {
+          "i": 0,
+          "ms": 124
+        },
+        {
+          "i": 3,
+          "ms": 124
+        },
+        {
+          "i": 4,
+          "ms": 124
+        },
+        {
+          "i": 3,
+          "ms": 124
+        }
+      ]
+    },
+    "dance": {
+      "sheet": "dance.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 142
+        },
+        {
+          "i": 1,
+          "ms": 142
+        },
+        {
+          "i": 2,
+          "ms": 142
+        },
+        {
+          "i": 1,
+          "ms": 142
+        },
+        {
+          "i": 0,
+          "ms": 142
+        },
+        {
+          "i": 3,
+          "ms": 142
+        },
+        {
+          "i": 4,
+          "ms": 142
+        },
+        {
+          "i": 3,
+          "ms": 142
+        }
+      ]
+    },
+    "eat": {
+      "sheet": "eat.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 320
+        },
+        {
+          "i": 1,
+          "ms": 140
+        },
+        {
+          "i": 2,
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 210
+        },
+        {
+          "i": 4,
+          "ms": 220
+        },
+        {
+          "i": 5,
+          "ms": 110
+        },
+        {
+          "i": 6,
+          "ms": 410
+        }
+      ]
+    },
+    "special": {
+      "sheet": "special.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 130
+        },
+        {
+          "i": 1,
+          "ms": 120
+        },
+        {
+          "i": 2,
+          "ms": 115
+        },
+        {
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
+          "ms": 180
+        },
+        {
+          "i": 5,
+          "ms": 300
+        },
+        {
+          "i": 6,
+          "ms": 180
+        },
+        {
+          "i": 7,
+          "ms": 140
+        },
+        {
+          "i": 8,
+          "ms": 110
+        },
+        {
+          "i": 9,
+          "ms": 110
+        },
+        {
+          "i": 0,
+          "ms": 230
+        }
+      ]
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "juggling": [
+      "juggling"
+    ],
+    "sweeping": [
+      "sweeping"
+    ],
+    "notification": [
+      "notification"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "error": [
+      "error"
+    ],
+    "sleeping": [
+      "sleeping"
+    ],
+    "waking": [
+      "waking"
+    ]
+  },
+  "reactions": {
+    "tapLeft": "tapLeft",
+    "tapRight": "tapRight",
+    "tickle": "tickle",
+    "annoyed": "annoyed",
+    "drag": "drag"
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "front"
+  },
+  "antigem": {
+    "emoji": "🏮",
+    "tag": "Lantern moth",
+    "treat": "🍯",
+    "about": "Wick carries a lantern even at noon. You never know when a tunnel will turn up.",
+    "special": {
+      "name": "Lantern Trail",
+      "anim": "special",
+      "emoji": "🏮",
+      "line": "Step where the light lands."
+    },
+    "motion": {
+      "bob": 0,
+      "breathe": 0,
+      "tilt": 0.17,
+      "squash": 0.13,
+      "spin": false,
+      "shadow": 0.18,
+      "size": 1
+    },
+    "lines": {
+      "hello": [
+        "Is it dark in here, or is it just me?"
+      ],
+      "name": [
+        "Wick. I scout ahead for Domi."
+      ],
+      "work": [
+        "I'll light this bit."
+      ],
+      "waiting": [
+        "A letter from {chat}. Can you take it?"
+      ],
+      "done": [
+        "Made it! You can put the lantern down."
+      ],
+      "error": [
+        "My light went out. Let me check the wick."
+      ],
+      "wake": [
+        "I heard wings. Oh. Mine."
+      ],
+      "nap": [
+        "Keep a light on for me?"
+      ],
+      "bye": [
+        "See you at the next bend."
+      ],
+      "eat": [
+        "A drop of honey for the road."
+      ],
+      "dance": [
+        "I learned this step from a firefly."
+      ]
+    },
+    "version": 1,
+    "moves": {
+      "dance": "dance",
+      "eat": "eat",
+      "special": "special"
+    }
+  }
+}
