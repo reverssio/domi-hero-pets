@@ -6,6 +6,251 @@
   "description": "Original animal companions for Domi.",
   "pets": [
     {
+      "id": "domi-burr",
+      "name": "Burr",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Burr grows moss on his shoulders and grumbles when you step on the seedlings. His Bramble Bank weaves a little shield out of roots.",
+      "emoji": "🦡",
+      "tags": [
+        "badger",
+        "moss",
+        "gardener"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-burr",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 109,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-burr/preview.png",
+      "preview_commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "preview_sha256": "b0a8dba1906f8ba805ec98b7a6bf3acbabc913e5627d2a0032e5382615ed746d",
+      "zip": "dist/domi-burr.zip",
+      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "sha256": "336b81955a11bf0c067b85f8a3c834a28390c0817234d99b84a579b0ee7e6d7f",
+      "size": 1444663
+    },
+    {
+      "id": "domi-nori",
+      "name": "Nori",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Nori is a tide-glass otter who hums while she mends things. When a chat needs you, she listens for your answer in a shell. Watch the bubble close around a crack in her glass during Sea Stitch.",
+      "emoji": "🦦",
+      "tags": [
+        "otter",
+        "tide glass",
+        "healer"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-nori",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 126,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-nori/preview.png",
+      "preview_commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "preview_sha256": "a64fcf2193a1b327c9f18d851ad3bf0d9c77fd8928a7254e4bb2991df97b84c2",
+      "zip": "dist/domi-nori.zip",
+      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "sha256": "6c31582776a02fd075ecaa84f6c102f6b8fa115ed7e668451111cc76de79ec16",
+      "size": 1608120
+    },
+    {
+      "id": "domi-ochre",
+      "name": "Ochre",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Ochre is a hoopoe who maps every bend in the trail. Watch the tip of that long bill dot a map while you work. In Sky Atlas, a flick of the crest draws a route in the air.",
+      "emoji": "🧭",
+      "tags": [
+        "hoopoe",
+        "compass",
+        "mapmaker"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-ochre",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 117,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-ochre/preview.png",
+      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
+      "preview_sha256": "f4394bc59121ac5734cf6603dd278530a3c075602fc45de5e675e023e2981f31",
+      "zip": "dist/domi-ochre.zip",
+      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "sha256": "3619654ca65f92e4e50c56855fe0683e8ea661a856119a1fad7cec1be965c6c0",
+      "size": 1221492
+    },
+    {
+      "id": "domi-rivet",
+      "name": "Rivet",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Rivet keeps watch with a clock built into his shell. Try Borrowed Second in a rain shower. The drops hang in midair long enough for him to wink at you.",
+      "emoji": "🐢",
+      "tags": [
+        "tortoise",
+        "clockwork",
+        "guard"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-rivet",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 107,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-rivet/preview.png",
+      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
+      "preview_sha256": "6a796a1af0696e3b74f574f6886beec1d8abc7c62d68186d773d1fbf8a7072ba",
+      "zip": "dist/domi-rivet.zip",
+      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "sha256": "108ea5461144e2b35c6bc6fb12e6b17e558d521691c4057450d32ed678812314",
+      "size": 1498849
+    },
+    {
+      "id": "domi-tavi",
+      "name": "Tavi",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "description": "Tavi races the rain to get your letters home dry. This storm-kite fox can stamp a letter with one paw and juggle three more. Try Tailwind and watch what the wind folds up.",
+      "emoji": "🦊",
+      "tags": [
+        "fox",
+        "kite",
+        "courier"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-tavi",
+      "pixel_art": false,
+      "animations": 19,
+      "frames": 124,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-tavi/preview.png",
+      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
+      "preview_sha256": "61c7dd9de040a045716641fa4cf0f315bb578cd788b38d0f99166a746fe99bd8",
+      "zip": "dist/domi-tavi.zip",
+      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
+      "sha256": "0a1e43608b1f4036a0e27d8f4b54fabb57b9f6b8e61ca0cf5be7eb92908ac376",
+      "size": 1518004
+    },
+    {
       "id": "domi-wick",
       "name": "Wick",
       "version": "1.0.1",
