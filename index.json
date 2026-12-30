@@ -8,7 +8,7 @@
     {
       "id": "domi-burr",
       "name": "Burr",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -16,7 +16,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Burr grows moss on his shoulders and grumbles when you step on the seedlings. His Bramble Bank weaves a little shield out of roots.",
+      "description": "Burr grows a garden on his shoulders. He fusses over each new shoot. Bramble Bank brings up a tangle of roots to shelter his seedlings.",
       "emoji": "🦡",
       "tags": [
         "badger",
@@ -25,8 +25,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-burr",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 109,
+      "animations": 26,
+      "frames": 211,
       "states": [
         "attention",
         "error",
@@ -47,17 +47,61 @@
         "tickle"
       ],
       "preview": "pets/domi-burr/preview.png",
-      "preview_commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "preview_sha256": "b0a8dba1906f8ba805ec98b7a6bf3acbabc913e5627d2a0032e5382615ed746d",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "602118194223230b9e8b359fe070289f47e364d17837c9138c68b201bb307c30",
       "zip": "dist/domi-burr.zip",
-      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "sha256": "336b81955a11bf0c067b85f8a3c834a28390c0817234d99b84a579b0ee7e6d7f",
-      "size": 1444663
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "1463270c2258f50209d6e7742e2dae6a806be569d3d152802845597ad965fb9e",
+      "size": 1847279,
+      "preview_motion": {
+        "path": "pets/domi-burr/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "82fd3e0cfa669b663f4676a24e80ab8d3732d7cd74198be7787d43818ea6b482",
+        "width": 80,
+        "height": 80,
+        "columns": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "durations": [
+          225,
+          180,
+          160,
+          60,
+          90,
+          65,
+          145,
+          170,
+          180,
+          175,
+          180,
+          175,
+          155,
+          170,
+          175,
+          190
+        ]
+      }
     },
     {
       "id": "domi-nori",
       "name": "Nori",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -65,7 +109,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Nori is a tide-glass otter who hums while she mends things. When a chat needs you, she listens for your answer in a shell. Watch the bubble close around a crack in her glass during Sea Stitch.",
+      "description": "Nori mends tide glass and listens for messages through a shell. In Sea Stitch she lifts a cracked drop into a bubble and seals it.",
       "emoji": "🦦",
       "tags": [
         "otter",
@@ -74,8 +118,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-nori",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 126,
+      "animations": 26,
+      "frames": 211,
       "states": [
         "attention",
         "error",
@@ -96,17 +140,61 @@
         "tickle"
       ],
       "preview": "pets/domi-nori/preview.png",
-      "preview_commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "preview_sha256": "a64fcf2193a1b327c9f18d851ad3bf0d9c77fd8928a7254e4bb2991df97b84c2",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "e1fa3c0588cb3a0d8b124bcea08f9532db0fdfe60db28a3d9b4329c6e8053a7f",
       "zip": "dist/domi-nori.zip",
-      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "sha256": "6c31582776a02fd075ecaa84f6c102f6b8fa115ed7e668451111cc76de79ec16",
-      "size": 1608120
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "41b8602a692de58296ce7c6cc36e6164762af61c69c1d42e8c63838198faf5eb",
+      "size": 1863345,
+      "preview_motion": {
+        "path": "pets/domi-nori/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "b932b899cf353355b468f1700022f460de0c00258e157baea0e3dab488b4c2c4",
+        "width": 80,
+        "height": 80,
+        "columns": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "durations": [
+          240,
+          200,
+          180,
+          140,
+          65,
+          85,
+          65,
+          160,
+          145,
+          170,
+          210,
+          160,
+          125,
+          195,
+          185,
+          170
+        ]
+      }
     },
     {
       "id": "domi-ochre",
       "name": "Ochre",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -114,7 +202,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Ochre is a hoopoe who maps every bend in the trail. Watch the tip of that long bill dot a map while you work. In Sky Atlas, a flick of the crest draws a route in the air.",
+      "description": "Ochre maps the paths other birds fly over. After a hard landing, the compass spins. Sky Atlas draws a route between the stars.",
       "emoji": "🧭",
       "tags": [
         "hoopoe",
@@ -123,8 +211,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-ochre",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 117,
+      "animations": 26,
+      "frames": 214,
       "states": [
         "attention",
         "error",
@@ -145,17 +233,65 @@
         "tickle"
       ],
       "preview": "pets/domi-ochre/preview.png",
-      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
-      "preview_sha256": "f4394bc59121ac5734cf6603dd278530a3c075602fc45de5e675e023e2981f31",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "91bad10b85d3d90cb4b1f6e27fa5a9e207eaa7c2a70324b9760fa8bd2ee8594b",
       "zip": "dist/domi-ochre.zip",
-      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "sha256": "3619654ca65f92e4e50c56855fe0683e8ea661a856119a1fad7cec1be965c6c0",
-      "size": 1221492
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "1df85f4021e7b523f96f560e095e92d8cefdfc6c76faa5241b77d6683c83e969",
+      "size": 1530580,
+      "preview_motion": {
+        "path": "pets/domi-ochre/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "1b674e2140e31ebdc2d6af8fb18e05742062ecba447f8c7f32a5907818cc8b1e",
+        "width": 80,
+        "height": 80,
+        "columns": 3,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          4,
+          5,
+          4,
+          0,
+          6,
+          7,
+          8,
+          9,
+          7,
+          6,
+          10,
+          0
+        ],
+        "durations": [
+          280,
+          180,
+          180,
+          200,
+          180,
+          155,
+          60,
+          85,
+          48,
+          180,
+          135,
+          125,
+          250,
+          138,
+          115,
+          96,
+          95,
+          190
+        ]
+      }
     },
     {
       "id": "domi-rivet",
       "name": "Rivet",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -163,7 +299,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Rivet keeps watch with a clock built into his shell. Try Borrowed Second in a rain shower. The drops hang in midair long enough for him to wink at you.",
+      "description": "Rivet keeps time on the little clock in his shell. With Borrowed Second he can hold the rain in midair, just long enough to slip beneath a leaf.",
       "emoji": "🐢",
       "tags": [
         "tortoise",
@@ -172,8 +308,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-rivet",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 107,
+      "animations": 26,
+      "frames": 211,
       "states": [
         "attention",
         "error",
@@ -194,17 +330,61 @@
         "tickle"
       ],
       "preview": "pets/domi-rivet/preview.png",
-      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
-      "preview_sha256": "6a796a1af0696e3b74f574f6886beec1d8abc7c62d68186d773d1fbf8a7072ba",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "10e0610c2fcd10f01fd64f9d111b06d7a2422172eb63ffe8a5b76fbcc3230083",
       "zip": "dist/domi-rivet.zip",
-      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "sha256": "108ea5461144e2b35c6bc6fb12e6b17e558d521691c4057450d32ed678812314",
-      "size": 1498849
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "42c634da2215f131d830a48b2c7b8830c77b1ab7e749086ef38f09e2a46727bd",
+      "size": 1748568,
+      "preview_motion": {
+        "path": "pets/domi-rivet/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "b56a3feb6b6e63806b1c7bb501c4b2620d2e173c4f6a7e0dd9cc9259f69d7fdf",
+        "width": 80,
+        "height": 80,
+        "columns": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "durations": [
+          220,
+          190,
+          170,
+          180,
+          170,
+          150,
+          110,
+          110,
+          110,
+          130,
+          190,
+          185,
+          190,
+          145,
+          165,
+          210
+        ]
+      }
     },
     {
       "id": "domi-tavi",
       "name": "Tavi",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -212,7 +392,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Tavi races the rain to get your letters home dry. This storm-kite fox can stamp a letter with one paw and juggle three more. Try Tailwind and watch what the wind folds up.",
+      "description": "Tavi is a storm-kite fox with a satchel full of letters. A tailwind helps on the long routes. Watch what happens when a gust catches the mail.",
       "emoji": "🦊",
       "tags": [
         "fox",
@@ -221,8 +401,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-tavi",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 124,
+      "animations": 26,
+      "frames": 211,
       "states": [
         "attention",
         "error",
@@ -243,17 +423,61 @@
         "tickle"
       ],
       "preview": "pets/domi-tavi/preview.png",
-      "preview_commit": "4f068a8f3c57b3746b288bc0e8a6c5b7d90969c4",
-      "preview_sha256": "61c7dd9de040a045716641fa4cf0f315bb578cd788b38d0f99166a746fe99bd8",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "dcbfb17f4f3bd1ffb482cae997ce4428748f91a09499a3a69762efcdce8c2207",
       "zip": "dist/domi-tavi.zip",
-      "commit": "ee3eb9d158ba744816bb5df086565200f014b5bc",
-      "sha256": "0a1e43608b1f4036a0e27d8f4b54fabb57b9f6b8e61ca0cf5be7eb92908ac376",
-      "size": 1518004
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "cc762649703d594048b04f78c5c7a39a12ac7a660ca443fecee4fa89c2a82c03",
+      "size": 1704530,
+      "preview_motion": {
+        "path": "pets/domi-tavi/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "5c9ff3903e11ef8c183244c3c5d36d866450f14f67c36b8c6fcde7f0840d9b0f",
+        "width": 80,
+        "height": 80,
+        "columns": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "durations": [
+          225,
+          180,
+          160,
+          160,
+          155,
+          150,
+          145,
+          170,
+          60,
+          90,
+          65,
+          175,
+          155,
+          170,
+          175,
+          190
+        ]
+      }
     },
     {
       "id": "domi-wick",
       "name": "Wick",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "authors": [
         {
           "name": "reverssio",
@@ -261,7 +485,7 @@
         }
       ],
       "license": "CC-BY-4.0",
-      "description": "Wick is a lantern moth who's a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home.",
+      "description": "Wick is a lantern moth who’s afraid of the dark. A letter tucked between those wings means someone needs you. Try Lantern Trail to meet the fireflies.",
       "emoji": "🏮",
       "tags": [
         "moth",
@@ -270,8 +494,8 @@
       ],
       "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-wick",
       "pixel_art": false,
-      "animations": 19,
-      "frames": 116,
+      "animations": 26,
+      "frames": 211,
       "states": [
         "attention",
         "error",
@@ -292,12 +516,56 @@
         "tickle"
       ],
       "preview": "pets/domi-wick/preview.png",
-      "preview_commit": "86fac4554fa8d0b03679b261a3728879c17fa512",
-      "preview_sha256": "6b34a6eeff9e426ffb8dbe965998746ca136d0885849e7641436aa059166fcc0",
+      "preview_commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "preview_sha256": "8d2f6b3dcaf4b640586000010c4d36eac205897d8f1e03a1939f8a706dbe72aa",
       "zip": "dist/domi-wick.zip",
-      "commit": "e9e6868f3a22d0ca73bbf60cd34ddbe99bef0b2f",
-      "sha256": "31165821c89c2d549fef3543ac1801db05f1a587318d9eeb8fe59edc1a264a63",
-      "size": 1584318
+      "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+      "sha256": "fb9de730777fa13c7ebbd473e0a2fed68c5b9f51be9692cabbcebd53c403b7a0",
+      "size": 1829422,
+      "preview_motion": {
+        "path": "pets/domi-wick/motion.png",
+        "commit": "e36dcd39b507a0e96042d79cf3b8eaff16a89d29",
+        "sha256": "77f09d48861e4136b48dcde2b99c2997d20300226be3339651f82e133b587a3e",
+        "width": 80,
+        "height": 80,
+        "columns": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "durations": [
+          220,
+          190,
+          170,
+          180,
+          170,
+          150,
+          110,
+          110,
+          110,
+          130,
+          190,
+          185,
+          190,
+          145,
+          165,
+          210
+        ]
+      }
     }
   ]
 }
