@@ -5,7 +5,7 @@
   "author": "reverssio",
   "license": "CC-BY-4.0",
   "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-wick",
-  "description": "Wick is a lantern moth who's a little afraid of the dark. Watch those wings fold around a letter when a chat needs you. Try Lantern Trail to see how Wick gets home.",
+  "description": "Wick is a lantern moth who’s afraid of the dark. A letter tucked between those wings means someone needs you. Try Lantern Trail to meet the fireflies.",
   "pixelArt": false,
   "scale": 1,
   "canvas": {
@@ -14,17 +14,96 @@
   },
   "anchor": {
     "x": 80,
-    "baseline": 137.5
+    "baseline": 146
   },
   "contentBox": {
-    "x": 8,
-    "y": 12,
-    "w": 144,
-    "h": 126
+    "x": 10,
+    "y": 10,
+    "w": 140,
+    "h": 136
   },
   "animations": {
     "idle": {
       "sheet": "idle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 190
+        },
+        {
+          "i": 2,
+          "ms": 170
+        },
+        {
+          "i": 3,
+          "ms": 180
+        },
+        {
+          "i": 4,
+          "ms": 170
+        },
+        {
+          "i": 5,
+          "ms": 150
+        },
+        {
+          "i": 6,
+          "ms": 110
+        },
+        {
+          "i": 7,
+          "ms": 110
+        },
+        {
+          "i": 8,
+          "ms": 110
+        },
+        {
+          "i": 9,
+          "ms": 130
+        },
+        {
+          "i": 10,
+          "ms": 190
+        },
+        {
+          "i": 11,
+          "ms": 185
+        },
+        {
+          "i": 12,
+          "ms": 190
+        },
+        {
+          "i": 13,
+          "ms": 145
+        },
+        {
+          "i": 14,
+          "ms": 165
+        },
+        {
+          "i": 15,
+          "ms": 210
+        }
+      ]
+    },
+    "thinking": {
+      "sheet": "thinking.png",
       "frameW": 160,
       "frameH": 160,
       "cols": 1,
@@ -38,32 +117,36 @@
       "frames": [
         {
           "i": 0,
-          "ms": 1240
+          "ms": 240
         },
         {
           "i": 1,
-          "ms": 380
+          "ms": 155
         },
         {
           "i": 2,
-          "ms": 420
+          "ms": 180
         },
         {
           "i": 3,
-          "ms": 100
+          "ms": 170
         },
         {
           "i": 4,
-          "ms": 470
+          "ms": 215
         },
         {
-          "i": 1,
-          "ms": 700
+          "i": 5,
+          "ms": 165
+        },
+        {
+          "i": 6,
+          "ms": 180
         }
       ]
     },
-    "thinking": {
-      "sheet": "thinking.png",
+    "working": {
+      "sheet": "working.png",
       "frameW": 160,
       "frameH": 160,
       "cols": 2,
@@ -77,66 +160,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 500
-        },
-        {
-          "i": 1,
-          "ms": 460
-        },
-        {
-          "i": 2,
           "ms": 130
         },
         {
           "i": 1,
-          "ms": 470
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 95
         },
         {
           "i": 3,
-          "ms": 410
+          "ms": 90
         },
         {
-          "i": 0,
-          "ms": 160
-        }
-      ]
-    },
-    "working": {
-      "sheet": "working.png",
-      "frameW": 160,
-      "frameH": 160,
-      "cols": 1,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 160,
-        "h": 160
-      },
-      "loop": true,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 155
+          "i": 4,
+          "ms": 110
         },
         {
-          "i": 1,
-          "ms": 155
+          "i": 5,
+          "ms": 105
         },
         {
-          "i": 1,
-          "ms": 155
+          "i": 6,
+          "ms": 90
         },
         {
-          "i": 0,
-          "ms": 155
-        },
-        {
-          "i": 2,
-          "ms": 155
-        },
-        {
-          "i": 2,
-          "ms": 155
+          "i": 7,
+          "ms": 110
         }
       ]
     },
@@ -155,39 +207,39 @@
       "frames": [
         {
           "i": 0,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 1,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 2,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 3,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 4,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 5,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 6,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 7,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 8,
-          "ms": 115
+          "ms": 110
         }
       ]
     },
@@ -195,7 +247,7 @@
       "sheet": "sweeping.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -206,27 +258,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 160
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 160
-        },
-        {
-          "i": 1,
-          "ms": 160
-        },
-        {
-          "i": 0,
-          "ms": 160
+          "ms": 115
         },
         {
           "i": 2,
-          "ms": 160
+          "ms": 95
         },
         {
-          "i": 2,
-          "ms": 160
+          "i": 3,
+          "ms": 115
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 5,
+          "ms": 115
+        },
+        {
+          "i": 6,
+          "ms": 95
+        },
+        {
+          "i": 7,
+          "ms": 115
         }
       ]
     },
@@ -234,7 +294,7 @@
       "sheet": "notification.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -245,19 +305,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 600
+          "ms": 170
         },
         {
           "i": 1,
-          "ms": 400
-        },
-        {
-          "i": 0,
-          "ms": 620
+          "ms": 135
         },
         {
           "i": 2,
-          "ms": 400
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
+          "ms": 185
+        },
+        {
+          "i": 5,
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 145
+        },
+        {
+          "i": 7,
+          "ms": 180
         }
       ]
     },
@@ -265,7 +341,7 @@
       "sheet": "attention.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -276,23 +352,39 @@
       "frames": [
         {
           "i": 0,
+          "ms": 140
+        },
+        {
+          "i": 1,
           "ms": 125
         },
         {
-          "i": 1,
-          "ms": 160
-        },
-        {
           "i": 2,
-          "ms": 740
+          "ms": 120
         },
         {
-          "i": 1,
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
           "ms": 220
         },
         {
+          "i": 5,
+          "ms": 235
+        },
+        {
+          "i": 6,
+          "ms": 280
+        },
+        {
+          "i": 7,
+          "ms": 435
+        },
+        {
           "i": 0,
-          "ms": 460
+          "ms": 500
         }
       ]
     },
@@ -300,7 +392,7 @@
       "sheet": "error.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -315,19 +407,31 @@
         },
         {
           "i": 1,
-          "ms": 185
+          "ms": 225
         },
         {
           "i": 2,
-          "ms": 145
+          "ms": 260
         },
         {
-          "i": 1,
-          "ms": 630
+          "i": 3,
+          "ms": 335
         },
         {
-          "i": 0,
-          "ms": 180
+          "i": 4,
+          "ms": 460
+        },
+        {
+          "i": 5,
+          "ms": 500
+        },
+        {
+          "i": 6,
+          "ms": 345
+        },
+        {
+          "i": 7,
+          "ms": 255
         }
       ]
     },
@@ -335,7 +439,7 @@
       "sheet": "sleeping.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -346,19 +450,27 @@
       "frames": [
         {
           "i": 0,
-          "ms": 990
+          "ms": 410
         },
         {
           "i": 1,
-          "ms": 680
-        },
-        {
-          "i": 0,
-          "ms": 950
+          "ms": 380
         },
         {
           "i": 2,
-          "ms": 700
+          "ms": 380
+        },
+        {
+          "i": 3,
+          "ms": 410
+        },
+        {
+          "i": 4,
+          "ms": 380
+        },
+        {
+          "i": 5,
+          "ms": 380
         }
       ]
     },
@@ -366,7 +478,7 @@
       "sheet": "waking.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -381,19 +493,31 @@
         },
         {
           "i": 1,
-          "ms": 150
+          "ms": 195
         },
         {
           "i": 2,
-          "ms": 370
-        },
-        {
-          "i": 3,
           "ms": 180
         },
         {
+          "i": 3,
+          "ms": 225
+        },
+        {
           "i": 4,
-          "ms": 380
+          "ms": 290
+        },
+        {
+          "i": 5,
+          "ms": 260
+        },
+        {
+          "i": 6,
+          "ms": 190
+        },
+        {
+          "i": 7,
+          "ms": 200
         }
       ]
     },
@@ -412,23 +536,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 100
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 115
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 210
+          "ms": 155
         },
         {
           "i": 3,
-          "ms": 130
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 160
+          "ms": 180
         }
       ]
     },
@@ -447,23 +571,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 100
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 115
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 210
+          "ms": 155
         },
         {
           "i": 3,
-          "ms": 130
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 160
+          "ms": 180
         }
       ]
     },
@@ -471,7 +595,7 @@
       "sheet": "tickle.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -486,27 +610,27 @@
         },
         {
           "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 1,
-          "ms": 110
-        },
-        {
-          "i": 0,
-          "ms": 110
+          "ms": 105
         },
         {
           "i": 2,
           "ms": 110
         },
         {
-          "i": 2,
-          "ms": 110
+          "i": 3,
+          "ms": 95
+        },
+        {
+          "i": 4,
+          "ms": 95
+        },
+        {
+          "i": 5,
+          "ms": 130
         },
         {
           "i": 0,
-          "ms": 110
+          "ms": 155
         }
       ]
     },
@@ -525,23 +649,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 160
+          "ms": 150
         },
         {
           "i": 1,
-          "ms": 160
-        },
-        {
-          "i": 0,
-          "ms": 190
+          "ms": 145
         },
         {
           "i": 2,
-          "ms": 200
+          "ms": 195
         },
         {
-          "i": 0,
-          "ms": 400
+          "i": 3,
+          "ms": 270
+        },
+        {
+          "i": 4,
+          "ms": 410
+        },
+        {
+          "i": 5,
+          "ms": 365
+        },
+        {
+          "i": 6,
+          "ms": 210
         }
       ]
     },
@@ -560,19 +692,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 155
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 155
-        },
-        {
-          "i": 0,
-          "ms": 155
+          "ms": 125
         },
         {
           "i": 2,
           "ms": 155
+        },
+        {
+          "i": 3,
+          "ms": 126
+        },
+        {
+          "i": 4,
+          "ms": 120
+        },
+        {
+          "i": 5,
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 134
         }
       ]
     },
@@ -591,35 +735,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 1,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 2,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 1,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 0,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 3,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 4,
-          "ms": 124
+          "ms": 104
         },
         {
           "i": 3,
-          "ms": 124
+          "ms": 104
         }
       ]
     },
@@ -627,7 +771,7 @@
       "sheet": "dance.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -638,35 +782,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 142
+          "ms": 125
         },
         {
           "i": 1,
-          "ms": 142
+          "ms": 102
         },
         {
           "i": 2,
-          "ms": 142
-        },
-        {
-          "i": 1,
-          "ms": 142
-        },
-        {
-          "i": 0,
-          "ms": 142
+          "ms": 115
         },
         {
           "i": 3,
-          "ms": 142
+          "ms": 108
         },
         {
           "i": 4,
-          "ms": 142
+          "ms": 125
         },
         {
-          "i": 3,
-          "ms": 142
+          "i": 5,
+          "ms": 105
+        },
+        {
+          "i": 6,
+          "ms": 115
+        },
+        {
+          "i": 7,
+          "ms": 105
         }
       ]
     },
@@ -685,36 +829,107 @@
       "frames": [
         {
           "i": 0,
-          "ms": 320
+          "ms": 230
         },
         {
           "i": 1,
-          "ms": 140
+          "ms": 235
         },
         {
           "i": 2,
-          "ms": 120
+          "ms": 240
         },
         {
           "i": 3,
-          "ms": 210
+          "ms": 315
         },
         {
           "i": 4,
-          "ms": 220
+          "ms": 410
         },
         {
           "i": 5,
-          "ms": 110
+          "ms": 350
         },
         {
           "i": 6,
-          "ms": 410
+          "ms": 320
         }
       ]
     },
     "special": {
       "sheet": "special.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 180
+        },
+        {
+          "i": 1,
+          "ms": 185
+        },
+        {
+          "i": 2,
+          "ms": 130
+        },
+        {
+          "i": 3,
+          "ms": 120
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 5,
+          "ms": 135
+        },
+        {
+          "i": 6,
+          "ms": 150
+        },
+        {
+          "i": 7,
+          "ms": 185
+        },
+        {
+          "i": 8,
+          "ms": 230
+        },
+        {
+          "i": 9,
+          "ms": 275
+        },
+        {
+          "i": 10,
+          "ms": 195
+        },
+        {
+          "i": 11,
+          "ms": 170
+        },
+        {
+          "i": 12,
+          "ms": 160
+        },
+        {
+          "i": 0,
+          "ms": 185
+        }
+      ]
+    },
+    "grab": {
+      "sheet": "grab.png",
       "frameW": 160,
       "frameH": 160,
       "cols": 2,
@@ -728,35 +943,187 @@
       "frames": [
         {
           "i": 0,
-          "ms": 130
+          "ms": 60
         },
         {
           "i": 1,
-          "ms": 120
+          "ms": 60
         },
         {
           "i": 2,
-          "ms": 115
+          "ms": 70
         },
         {
           "i": 3,
-          "ms": 145
+          "ms": 90
+        }
+      ]
+    },
+    "shake": {
+      "sheet": "shake.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 78
+        },
+        {
+          "i": 2,
+          "ms": 88
+        },
+        {
+          "i": 3,
+          "ms": 85
         },
         {
           "i": 4,
-          "ms": 180
+          "ms": 80
         },
         {
           "i": 5,
-          "ms": 300
+          "ms": 87
+        }
+      ]
+    },
+    "thrown": {
+      "sheet": "thrown.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 65
+        },
+        {
+          "i": 2,
+          "ms": 60
+        },
+        {
+          "i": 3,
+          "ms": 65
+        },
+        {
+          "i": 4,
+          "ms": 88
+        },
+        {
+          "i": 5,
+          "ms": 67
         },
         {
           "i": 6,
-          "ms": 180
+          "ms": 63
         },
         {
           "i": 7,
-          "ms": 140
+          "ms": 57
+        }
+      ]
+    },
+    "impact": {
+      "sheet": "impact.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 42
+        },
+        {
+          "i": 1,
+          "ms": 63
+        },
+        {
+          "i": 2,
+          "ms": 58
+        },
+        {
+          "i": 3,
+          "ms": 72
+        },
+        {
+          "i": 4,
+          "ms": 85
+        }
+      ]
+    },
+    "dizzy": {
+      "sheet": "dizzy.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 3,
+          "ms": 110
+        },
+        {
+          "i": 4,
+          "ms": 110
+        },
+        {
+          "i": 5,
+          "ms": 110
+        },
+        {
+          "i": 6,
+          "ms": 110
+        },
+        {
+          "i": 7,
+          "ms": 110
         },
         {
           "i": 8,
@@ -767,8 +1134,126 @@
           "ms": 110
         },
         {
+          "i": 10,
+          "ms": 110
+        },
+        {
+          "i": 11,
+          "ms": 110
+        },
+        {
+          "i": 12,
+          "ms": 110
+        },
+        {
+          "i": 13,
+          "ms": 110
+        },
+        {
+          "i": 14,
+          "ms": 110
+        },
+        {
+          "i": 15,
+          "ms": 110
+        },
+        {
+          "i": 16,
+          "ms": 110
+        },
+        {
+          "i": 17,
+          "ms": 110
+        },
+        {
+          "i": 18,
+          "ms": 110
+        },
+        {
+          "i": 19,
+          "ms": 210
+        }
+      ]
+    },
+    "doubleTap": {
+      "sheet": "doubleTap.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
           "i": 0,
-          "ms": 230
+          "ms": 95
+        },
+        {
+          "i": 1,
+          "ms": 100
+        },
+        {
+          "i": 2,
+          "ms": 125
+        },
+        {
+          "i": 3,
+          "ms": 165
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 0,
+          "ms": 135
+        }
+      ]
+    },
+    "look": {
+      "sheet": "look.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 195
+        },
+        {
+          "i": 3,
+          "ms": 330
+        },
+        {
+          "i": 4,
+          "ms": 240
+        },
+        {
+          "i": 5,
+          "ms": 190
+        },
+        {
+          "i": 0,
+          "ms": 235
         }
       ]
     }
@@ -814,70 +1299,318 @@
   },
   "roam": {
     "anim": "walk",
-    "faces": "front"
+    "faces": "right"
   },
   "antigem": {
-    "emoji": "🏮",
+    "about": "Wick carries a lantern at noon. You never know when a tunnel will turn up.",
     "tag": "Lantern moth",
+    "emoji": "🏮",
     "treat": "🍯",
-    "about": "Wick carries a lantern even at noon. You never know when a tunnel will turn up.",
     "special": {
       "name": "Lantern Trail",
       "anim": "special",
       "emoji": "🏮",
-      "line": "Step where the light lands."
-    },
-    "motion": {
-      "bob": 0,
-      "breathe": 0,
-      "tilt": 0.17,
-      "squash": 0.13,
-      "spin": false,
-      "shadow": 0.18,
-      "size": 1
+      "line": "Mind the step. Follow my light."
     },
     "lines": {
       "hello": [
-        "Is it dark in here, or is it just me?"
+        "It’s cozy in here."
       ],
       "name": [
-        "Wick. I scout ahead for Domi."
+        "I’m Wick. I scout ahead."
       ],
       "work": [
-        "I'll light this bit.",
-        "Pass me the little brass lamp."
+        "A turn of the key should do it."
       ],
       "waiting": [
-        "A letter from {chat}. Can you take it?"
+        "A letter from {chat}. Will you take it?"
       ],
       "done": [
-        "Made it! You can put the lantern down."
+        "Made it!"
       ],
       "error": [
-        "My light went out. Let me check the wick."
+        "My light went out."
       ],
       "wake": [
-        "I heard wings. Oh. Mine.",
         "Is it dusk yet?"
       ],
       "nap": [
-        "Keep a light on for me?"
+        "Leave a little light on?"
       ],
       "bye": [
         "See you at the next bend."
       ],
+      "grab": [
+        "Going my way?"
+      ],
+      "shake": [
+        "Easy on the wings!"
+      ],
+      "fling": [
+        "That’s quite a breeze!"
+      ],
+      "ouch": [
+        "Bump!"
+      ],
+      "dizzy": [
+        "How many lanterns am I holding?"
+      ],
+      "tap": [
+        "Hello there."
+      ],
+      "doubleTap": [
+        "You came back!"
+      ],
+      "tickle": [
+        "Hee! That’s my tickly spot."
+      ],
+      "angry": [
+        "I need a little space."
+      ],
       "eat": [
-        "A drop of honey for the road."
+        "Just a drop of honey."
       ],
       "dance": [
-        "I learned this step from a firefly."
+        "A firefly taught me this step."
       ]
     },
-    "version": 1,
     "moves": {
       "dance": "dance",
       "eat": "eat",
-      "special": "special"
-    }
+      "special": "special",
+      "grab": "grab",
+      "shake": "shake",
+      "thrown": "thrown",
+      "impact": "impact",
+      "dizzy": "dizzy",
+      "doubleTap": "doubleTap",
+      "look": "look"
+    },
+    "looks": [
+      {
+        "id": "plum-dusk",
+        "name": "Plum dusk",
+        "palette": {
+          "#36BBA9": "#AF80CD",
+          "#155A69": "#543F79",
+          "#87EBC8": "#ECBFE0",
+          "#D1FFD6": "#FFD8BD",
+          "#FFAE43": "#F97B75",
+          "#AF5132": "#AC3B55",
+          "#FFE67A": "#FFC59C",
+          "#FFF6D6": "#FFF0DE",
+          "#F5C189": "#EABFAC",
+          "#B16A5A": "#AE7387",
+          "#1A4F5F": "#4D396C",
+          "#2B2C41": "#372744",
+          "#FFEFCF": "#FEE5D9",
+          "#204355": "#46335F",
+          "#1C6D76": "#664C8A",
+          "#25384B": "#3E2D51",
+          "#F7CC98": "#EEC9B6",
+          "#2FA89C": "#9D73BC",
+          "#F7C886": "#EEC0A9",
+          "#3B2935": "#3B2B3E",
+          "#77E1C2": "#E0B2DC",
+          "#FDEBC7": "#FBE6D4",
+          "#FFA74E": "#FA7E76",
+          "#F9D6A8": "#F2D3C0",
+          "#FFB94E": "#FA8A7D",
+          "#FDDF7D": "#FBC49F",
+          "#245566": "#574072",
+          "#FBE1B7": "#F7DCCA",
+          "#EF9B40": "#EA6E6F",
+          "#F7CD9E": "#EECCBA",
+          "#AF563A": "#AC465F",
+          "#6F5862": "#94486B",
+          "#593D39": "#583343",
+          "#FFDB6F": "#FEB694",
+          "#FFFADA": "#FFF3E1",
+          "#594C57": "#594A58",
+          "#C2FBD3": "#FBD3C4",
+          "#174D5D": "#49376A",
+          "#43948F": "#9172A2",
+          "#228183": "#78599B",
+          "#DFD2BD": "#DFCDC3",
+          "#F9DAB3": "#F2D9C8",
+          "#785535": "#764049",
+          "#A08B8A": "#A0888E",
+          "#EFA048": "#EA7979",
+          "#492B36": "#49263D",
+          "#BF6435": "#BB485B",
+          "#837677": "#83747A",
+          "#29948F": "#8B66AB",
+          "#83593C": "#804550",
+          "#46C5AF": "#BB8DD1",
+          "#EFDCCC": "#EED8D3",
+          "#D2CAB4": "#D2C5BA",
+          "#CF7639": "#CB5562",
+          "#FFD064": "#FDA78C",
+          "#4B454E": "#4B4450",
+          "#C0AEA4": "#C0ABA8"
+        }
+      },
+      {
+        "id": "cornflower",
+        "name": "Cornflower",
+        "palette": {
+          "#36BBA9": "#5498E2",
+          "#155A69": "#2F4886",
+          "#87EBC8": "#8CDFF2",
+          "#D1FFD6": "#D8FFFA",
+          "#FFAE43": "#8AE7DB",
+          "#AF5132": "#268FAB",
+          "#FFE67A": "#E5FFCE",
+          "#FFF6D6": "#FFF9E2",
+          "#F5C189": "#D2C8E1",
+          "#B16A5A": "#837BB7",
+          "#1A4F5F": "#2F4076",
+          "#2B2C41": "#302947",
+          "#FFEFCF": "#E8FAED",
+          "#204355": "#2F3866",
+          "#1C6D76": "#365898",
+          "#25384B": "#303157",
+          "#F7CC98": "#DBD2E1",
+          "#2FA89C": "#4D88D0",
+          "#F7C886": "#D6D3DD",
+          "#3B2935": "#322D48",
+          "#77E1C2": "#81D1EF",
+          "#FDEBC7": "#F6EFE2",
+          "#FFA74E": "#A1D5C8",
+          "#F9D6A8": "#E4DCE1",
+          "#FFB94E": "#9CECD8",
+          "#FDDF7D": "#E1F4D2",
+          "#245566": "#39477D",
+          "#FBE1B7": "#EDE5E2",
+          "#EF9B40": "#76D5D1",
+          "#F7CD9E": "#DBD3E4",
+          "#AF563A": "#398BAD",
+          "#6F5862": "#7E4D73",
+          "#593D39": "#424958",
+          "#FFDB6F": "#D3FAD1",
+          "#FFFADA": "#FAFFEB",
+          "#594C57": "#594C59",
+          "#C2FBD3": "#C9F9F8",
+          "#174D5D": "#2C3F74",
+          "#43948F": "#5484B1",
+          "#228183": "#3E68AB",
+          "#DFD2BD": "#DFD5C6",
+          "#F9DAB3": "#E4DEE8",
+          "#785535": "#496B72",
+          "#A08B8A": "#A08C8F",
+          "#EFA048": "#89D1D4",
+          "#492B36": "#2E374E",
+          "#BF6435": "#3AA1B5",
+          "#837677": "#83777B",
+          "#29948F": "#4578BD",
+          "#83593C": "#547079",
+          "#46C5AF": "#5FA6E5",
+          "#EFDCCC": "#D4E9E4",
+          "#D2CAB4": "#D2CCBE",
+          "#CF7639": "#4EB2BE",
+          "#FFD064": "#C1F5D3",
+          "#4B454E": "#4B4650",
+          "#C0AEA4": "#C0B0AB"
+        }
+      },
+      {
+        "id": "apricot",
+        "name": "Apricot",
+        "palette": {
+          "#36BBA9": "#FF9373",
+          "#155A69": "#923E53",
+          "#87EBC8": "#FFC585",
+          "#D1FFD6": "#FFF0B3",
+          "#FFAE43": "#FFE560",
+          "#AF5132": "#E16938",
+          "#FFE67A": "#FFFFBA",
+          "#FFF6D6": "#FFEDD4",
+          "#F5C189": "#EBAC83",
+          "#B16A5A": "#B26070",
+          "#1A4F5F": "#7E384D",
+          "#2B2C41": "#44273D",
+          "#FFEFCF": "#FFFAD5",
+          "#204355": "#6B3248",
+          "#1C6D76": "#A84F59",
+          "#25384B": "#572D42",
+          "#F7CC98": "#EFB993",
+          "#2FA89C": "#E9826D",
+          "#F7C886": "#EFBD8E",
+          "#3B2935": "#3C273A",
+          "#77E1C2": "#FFBB81",
+          "#FDEBC7": "#FBE0C4",
+          "#FFA74E": "#FFD365",
+          "#F9D6A8": "#F3C6A3",
+          "#FFB94E": "#FFEA72",
+          "#FDDF7D": "#FBEEAF",
+          "#245566": "#883F54",
+          "#FBE1B7": "#F7D3B4",
+          "#EF9B40": "#F9CC58",
+          "#F7CD9E": "#EFBD99",
+          "#AF563A": "#D86743",
+          "#6F5862": "#BA4755",
+          "#593D39": "#59483F",
+          "#FFDB6F": "#FFFAA8",
+          "#FFFADA": "#FFFFE7",
+          "#594C57": "#594A56",
+          "#C2FBD3": "#FFE7AA",
+          "#174D5D": "#7B374B",
+          "#43948F": "#BE7467",
+          "#228183": "#BE6060",
+          "#DFD2BD": "#DFCBBB",
+          "#F9DAB3": "#F3CDAF",
+          "#785535": "#786B41",
+          "#A08B8A": "#A0878A",
+          "#EFA048": "#F0CA63",
+          "#492B36": "#532F37",
+          "#BF6435": "#E78240",
+          "#837677": "#837376",
+          "#29948F": "#D37166",
+          "#83593C": "#836F47",
+          "#46C5AF": "#FF9D77",
+          "#EFDCCC": "#F9E1CD",
+          "#D2CAB4": "#D2C3B2",
+          "#CF7639": "#ED9B48",
+          "#FFD064": "#FFF596",
+          "#4B454E": "#4B434E",
+          "#C0AEA4": "#C0A9A2"
+        }
+      }
+    ],
+    "motion": {
+      "bob": 0.68,
+      "breathe": 0.58,
+      "tilt": 0.16,
+      "squash": 0.13,
+      "shadow": 0.26,
+      "spin": false,
+      "size": 1
+    },
+    "events": {
+      "attention": [
+        {
+          "frame": 3,
+          "fx": "stars",
+          "count": 3
+        }
+      ],
+      "doubleTap": [
+        {
+          "frame": 2,
+          "fx": "hearts",
+          "count": 2
+        }
+      ]
+    },
+    "version": 1
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "look",
+        "ms": 1565,
+        "weight": 1
+      }
+    ]
   }
 }

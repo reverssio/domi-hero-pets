@@ -2,10 +2,20 @@
   "$schema": "../../schema/store.schema.json",
   "id": "domi-rivet",
   "name": "Rivet",
-  "version": "1.0.0",
-  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "reverssio",
+      "github": "reverssio"
+    }
+  ],
   "license": "CC-BY-4.0",
-  "description": "Rivet keeps watch with a clock built into his shell. Try Borrowed Second in a rain shower. The drops hang in midair long enough for him to wink at you.",
+  "description": "Rivet keeps time on the little clock in his shell. With Borrowed Second he can hold the rain in midair, just long enough to slip beneath a leaf.",
   "emoji": "🐢",
-  "tags": ["tortoise", "clockwork", "guard"]
+  "tags": [
+    "tortoise",
+    "clockwork",
+    "guard"
+  ],
+  "animated_preview": true
 }

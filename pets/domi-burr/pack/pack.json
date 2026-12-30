@@ -5,7 +5,7 @@
   "author": "reverssio",
   "license": "CC-BY-4.0",
   "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-burr",
-  "description": "Burr grows moss on his shoulders and grumbles when you step on the seedlings. His Bramble Bank weaves a little shield out of roots.",
+  "description": "Burr grows a garden on his shoulders. He fusses over each new shoot. Bramble Bank brings up a tangle of roots to shelter his seedlings.",
   "pixelArt": false,
   "scale": 1,
   "canvas": {
@@ -14,20 +14,20 @@
   },
   "anchor": {
     "x": 80,
-    "baseline": 138.75
+    "baseline": 146
   },
   "contentBox": {
-    "x": 11,
-    "y": 10,
-    "w": 138,
-    "h": 130
+    "x": 7,
+    "y": 9,
+    "w": 146,
+    "h": 137
   },
   "animations": {
     "idle": {
       "sheet": "idle.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 4,
       "box": {
         "x": 0,
         "y": 0,
@@ -38,23 +38,67 @@
       "frames": [
         {
           "i": 0,
-          "ms": 1150
+          "ms": 225
         },
         {
           "i": 1,
-          "ms": 430
+          "ms": 180
         },
         {
           "i": 2,
-          "ms": 360
+          "ms": 160
         },
         {
           "i": 3,
-          "ms": 110
+          "ms": 60
         },
         {
           "i": 4,
-          "ms": 920
+          "ms": 90
+        },
+        {
+          "i": 5,
+          "ms": 65
+        },
+        {
+          "i": 6,
+          "ms": 145
+        },
+        {
+          "i": 7,
+          "ms": 170
+        },
+        {
+          "i": 8,
+          "ms": 180
+        },
+        {
+          "i": 9,
+          "ms": 175
+        },
+        {
+          "i": 10,
+          "ms": 180
+        },
+        {
+          "i": 11,
+          "ms": 175
+        },
+        {
+          "i": 12,
+          "ms": 155
+        },
+        {
+          "i": 13,
+          "ms": 170
+        },
+        {
+          "i": 14,
+          "ms": 175
+        },
+        {
+          "i": 15,
+          "ms": 190
         }
       ]
     },
@@ -73,19 +117,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 490
+          "ms": 240
         },
         {
           "i": 1,
-          "ms": 460
-        },
-        {
-          "i": 0,
-          "ms": 410
+          "ms": 155
         },
         {
           "i": 2,
-          "ms": 570
+          "ms": 180
+        },
+        {
+          "i": 3,
+          "ms": 170
+        },
+        {
+          "i": 4,
+          "ms": 215
+        },
+        {
+          "i": 5,
+          "ms": 165
+        },
+        {
+          "i": 6,
+          "ms": 180
         }
       ]
     },
@@ -93,7 +149,7 @@
       "sheet": "working.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -104,19 +160,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 170
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 170
-        },
-        {
-          "i": 0,
-          "ms": 170
+          "ms": 110
         },
         {
           "i": 2,
-          "ms": 170
+          "ms": 95
+        },
+        {
+          "i": 3,
+          "ms": 90
+        },
+        {
+          "i": 4,
+          "ms": 110
+        },
+        {
+          "i": 5,
+          "ms": 105
+        },
+        {
+          "i": 6,
+          "ms": 90
+        },
+        {
+          "i": 7,
+          "ms": 110
         }
       ]
     },
@@ -135,39 +207,39 @@
       "frames": [
         {
           "i": 0,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 1,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 2,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 3,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 4,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 5,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 6,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 7,
-          "ms": 120
+          "ms": 110
         },
         {
           "i": 8,
-          "ms": 120
+          "ms": 110
         }
       ]
     },
@@ -175,7 +247,7 @@
       "sheet": "sweeping.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -186,19 +258,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 200
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 200
-        },
-        {
-          "i": 0,
-          "ms": 200
+          "ms": 115
         },
         {
           "i": 2,
-          "ms": 200
+          "ms": 95
+        },
+        {
+          "i": 3,
+          "ms": 115
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 5,
+          "ms": 115
+        },
+        {
+          "i": 6,
+          "ms": 95
+        },
+        {
+          "i": 7,
+          "ms": 115
         }
       ]
     },
@@ -206,7 +294,7 @@
       "sheet": "notification.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -217,19 +305,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 360
+          "ms": 170
         },
         {
           "i": 1,
-          "ms": 510
-        },
-        {
-          "i": 0,
-          "ms": 320
+          "ms": 135
         },
         {
           "i": 2,
-          "ms": 460
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
+          "ms": 185
+        },
+        {
+          "i": 5,
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 145
+        },
+        {
+          "i": 7,
+          "ms": 180
         }
       ]
     },
@@ -237,7 +341,7 @@
       "sheet": "attention.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 3,
       "box": {
         "x": 0,
         "y": 0,
@@ -248,23 +352,39 @@
       "frames": [
         {
           "i": 0,
-          "ms": 110
+          "ms": 140
         },
         {
           "i": 1,
-          "ms": 150
+          "ms": 125
         },
         {
           "i": 2,
-          "ms": 740
+          "ms": 120
         },
         {
-          "i": 1,
-          "ms": 170
+          "i": 3,
+          "ms": 145
         },
         {
-          "i": 0,
-          "ms": 330
+          "i": 4,
+          "ms": 220
+        },
+        {
+          "i": 5,
+          "ms": 235
+        },
+        {
+          "i": 6,
+          "ms": 280
+        },
+        {
+          "i": 7,
+          "ms": 435
+        },
+        {
+          "i": 8,
+          "ms": 500
         }
       ]
     },
@@ -283,23 +403,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 180
+          "ms": 220
         },
         {
           "i": 1,
-          "ms": 150
+          "ms": 225
         },
         {
           "i": 2,
-          "ms": 140
+          "ms": 260
+        },
+        {
+          "i": 3,
+          "ms": 335
+        },
+        {
+          "i": 3,
+          "ms": 460
+        },
+        {
+          "i": 2,
+          "ms": 500
         },
         {
           "i": 1,
-          "ms": 170
+          "ms": 345
         },
         {
-          "i": 0,
-          "ms": 660
+          "i": 4,
+          "ms": 255
         }
       ]
     },
@@ -307,7 +439,7 @@
       "sheet": "sleeping.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -318,19 +450,27 @@
       "frames": [
         {
           "i": 0,
-          "ms": 950
+          "ms": 410
         },
         {
           "i": 1,
-          "ms": 710
-        },
-        {
-          "i": 0,
-          "ms": 920
+          "ms": 380
         },
         {
           "i": 2,
-          "ms": 760
+          "ms": 380
+        },
+        {
+          "i": 3,
+          "ms": 410
+        },
+        {
+          "i": 2,
+          "ms": 380
+        },
+        {
+          "i": 1,
+          "ms": 380
         }
       ]
     },
@@ -338,7 +478,7 @@
       "sheet": "waking.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -349,23 +489,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 200
+          "ms": 260
         },
         {
           "i": 1,
-          "ms": 190
+          "ms": 195
         },
         {
           "i": 2,
-          "ms": 450
-        },
-        {
-          "i": 3,
           "ms": 180
         },
         {
+          "i": 3,
+          "ms": 225
+        },
+        {
           "i": 4,
-          "ms": 240
+          "ms": 290
+        },
+        {
+          "i": 5,
+          "ms": 260
+        },
+        {
+          "i": 6,
+          "ms": 190
+        },
+        {
+          "i": 7,
+          "ms": 200
         }
       ]
     },
@@ -373,7 +525,7 @@
       "sheet": "tapLeft.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -384,23 +536,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 90
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 120
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 200
+          "ms": 155
         },
         {
-          "i": 1,
-          "ms": 140
+          "i": 3,
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 190
+          "ms": 180
         }
       ]
     },
@@ -408,7 +560,7 @@
       "sheet": "tapRight.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -419,23 +571,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 90
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 120
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 200
+          "ms": 155
         },
         {
-          "i": 1,
-          "ms": 140
+          "i": 3,
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 190
+          "ms": 180
         }
       ]
     },
@@ -454,31 +606,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 115
+          "ms": 110
         },
         {
           "i": 1,
-          "ms": 115
-        },
-        {
-          "i": 0,
-          "ms": 115
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 115
+          "ms": 110
         },
         {
-          "i": 0,
-          "ms": 115
+          "i": 3,
+          "ms": 95
         },
         {
-          "i": 1,
-          "ms": 115
+          "i": 4,
+          "ms": 95
         },
         {
-          "i": 0,
-          "ms": 115
+          "i": 5,
+          "ms": 130
+        },
+        {
+          "i": 6,
+          "ms": 155
         }
       ]
     },
@@ -501,19 +653,27 @@
         },
         {
           "i": 1,
-          "ms": 140
+          "ms": 145
         },
         {
           "i": 2,
-          "ms": 170
+          "ms": 195
         },
         {
-          "i": 1,
-          "ms": 220
+          "i": 3,
+          "ms": 270
         },
         {
-          "i": 0,
-          "ms": 480
+          "i": 4,
+          "ms": 410
+        },
+        {
+          "i": 5,
+          "ms": 365
+        },
+        {
+          "i": 6,
+          "ms": 210
         }
       ]
     },
@@ -532,19 +692,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 170
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 170
-        },
-        {
-          "i": 0,
-          "ms": 170
+          "ms": 125
         },
         {
           "i": 2,
-          "ms": 170
+          "ms": 155
+        },
+        {
+          "i": 3,
+          "ms": 126
+        },
+        {
+          "i": 4,
+          "ms": 120
+        },
+        {
+          "i": 5,
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 134
         }
       ]
     },
@@ -563,35 +735,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 1,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 2,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 3,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 4,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 5,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 6,
-          "ms": 145
+          "ms": 104
         },
         {
           "i": 7,
-          "ms": 145
+          "ms": 104
         }
       ]
     },
@@ -599,7 +771,7 @@
       "sheet": "dance.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -610,35 +782,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 140
+          "ms": 125
         },
         {
           "i": 1,
-          "ms": 140
+          "ms": 102
         },
         {
           "i": 2,
-          "ms": 140
-        },
-        {
-          "i": 1,
-          "ms": 140
-        },
-        {
-          "i": 0,
-          "ms": 140
+          "ms": 115
         },
         {
           "i": 3,
-          "ms": 140
+          "ms": 108
         },
         {
           "i": 4,
-          "ms": 140
+          "ms": 125
         },
         {
-          "i": 3,
-          "ms": 140
+          "i": 5,
+          "ms": 105
+        },
+        {
+          "i": 6,
+          "ms": 115
+        },
+        {
+          "i": 7,
+          "ms": 105
         }
       ]
     },
@@ -657,31 +829,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 320
+          "ms": 230
         },
         {
           "i": 1,
-          "ms": 145
+          "ms": 235
         },
         {
           "i": 2,
-          "ms": 120
+          "ms": 240
         },
         {
           "i": 3,
-          "ms": 210
+          "ms": 315
         },
         {
           "i": 4,
-          "ms": 170
+          "ms": 410
         },
         {
           "i": 5,
-          "ms": 130
+          "ms": 350
         },
         {
           "i": 6,
-          "ms": 300
+          "ms": 320
         }
       ]
     },
@@ -689,7 +861,7 @@
       "sheet": "special.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 3,
+      "cols": 1,
       "box": {
         "x": 0,
         "y": 0,
@@ -700,47 +872,388 @@
       "frames": [
         {
           "i": 0,
-          "ms": 120
+          "ms": 180
         },
         {
           "i": 1,
-          "ms": 115
+          "ms": 185
         },
         {
           "i": 2,
-          "ms": 170
-        },
-        {
-          "i": 3,
           "ms": 130
         },
         {
+          "i": 3,
+          "ms": 120
+        },
+        {
           "i": 4,
-          "ms": 150
+          "ms": 130
         },
         {
           "i": 5,
-          "ms": 200
-        },
-        {
-          "i": 5,
-          "ms": 380
-        },
-        {
-          "i": 6,
-          "ms": 160
-        },
-        {
-          "i": 7,
           "ms": 135
         },
         {
+          "i": 6,
+          "ms": 150
+        },
+        {
+          "i": 7,
+          "ms": 185
+        },
+        {
           "i": 8,
-          "ms": 125
+          "ms": 230
+        },
+        {
+          "i": 9,
+          "ms": 275
+        },
+        {
+          "i": 10,
+          "ms": 195
+        },
+        {
+          "i": 11,
+          "ms": 170
+        },
+        {
+          "i": 12,
+          "ms": 160
         },
         {
           "i": 0,
-          "ms": 280
+          "ms": 185
+        }
+      ]
+    },
+    "grab": {
+      "sheet": "grab.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 60
+        },
+        {
+          "i": 1,
+          "ms": 60
+        },
+        {
+          "i": 1,
+          "ms": 70
+        },
+        {
+          "i": 0,
+          "ms": 90
+        }
+      ]
+    },
+    "shake": {
+      "sheet": "shake.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 78
+        },
+        {
+          "i": 2,
+          "ms": 88
+        },
+        {
+          "i": 3,
+          "ms": 85
+        },
+        {
+          "i": 4,
+          "ms": 80
+        },
+        {
+          "i": 5,
+          "ms": 87
+        }
+      ]
+    },
+    "thrown": {
+      "sheet": "thrown.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 65
+        },
+        {
+          "i": 2,
+          "ms": 60
+        },
+        {
+          "i": 3,
+          "ms": 65
+        },
+        {
+          "i": 4,
+          "ms": 88
+        },
+        {
+          "i": 5,
+          "ms": 67
+        },
+        {
+          "i": 6,
+          "ms": 63
+        },
+        {
+          "i": 7,
+          "ms": 57
+        }
+      ]
+    },
+    "impact": {
+      "sheet": "impact.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 42
+        },
+        {
+          "i": 1,
+          "ms": 63
+        },
+        {
+          "i": 2,
+          "ms": 58
+        },
+        {
+          "i": 3,
+          "ms": 72
+        },
+        {
+          "i": 4,
+          "ms": 85
+        }
+      ]
+    },
+    "dizzy": {
+      "sheet": "dizzy.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 3,
+          "ms": 110
+        },
+        {
+          "i": 4,
+          "ms": 110
+        },
+        {
+          "i": 5,
+          "ms": 110
+        },
+        {
+          "i": 6,
+          "ms": 110
+        },
+        {
+          "i": 7,
+          "ms": 110
+        },
+        {
+          "i": 8,
+          "ms": 110
+        },
+        {
+          "i": 9,
+          "ms": 110
+        },
+        {
+          "i": 10,
+          "ms": 110
+        },
+        {
+          "i": 11,
+          "ms": 110
+        },
+        {
+          "i": 12,
+          "ms": 110
+        },
+        {
+          "i": 13,
+          "ms": 110
+        },
+        {
+          "i": 14,
+          "ms": 110
+        },
+        {
+          "i": 15,
+          "ms": 110
+        },
+        {
+          "i": 16,
+          "ms": 110
+        },
+        {
+          "i": 17,
+          "ms": 110
+        },
+        {
+          "i": 18,
+          "ms": 110
+        },
+        {
+          "i": 19,
+          "ms": 210
+        }
+      ]
+    },
+    "doubleTap": {
+      "sheet": "doubleTap.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 95
+        },
+        {
+          "i": 1,
+          "ms": 100
+        },
+        {
+          "i": 2,
+          "ms": 125
+        },
+        {
+          "i": 3,
+          "ms": 165
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 5,
+          "ms": 135
+        }
+      ]
+    },
+    "look": {
+      "sheet": "look.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 195
+        },
+        {
+          "i": 3,
+          "ms": 330
+        },
+        {
+          "i": 4,
+          "ms": 240
+        },
+        {
+          "i": 5,
+          "ms": 190
+        },
+        {
+          "i": 0,
+          "ms": 235
         }
       ]
     }
@@ -786,68 +1299,312 @@
   },
   "roam": {
     "anim": "walk",
-    "faces": "front"
+    "faces": "right"
   },
   "antigem": {
-    "emoji": "🦡",
+    "about": "Burr claims the birds keep stealing his berries. He leaves a bowl out for them every morning.",
     "tag": "Moss badger",
-    "treat": "🥕",
-    "about": "Burr tends the garden behind Domi. He'll grumble about the mud, then wipe it off your boots.",
+    "emoji": "🦡",
+    "treat": "🫐",
     "special": {
       "name": "Bramble Bank",
       "anim": "special",
       "emoji": "🌿",
-      "line": "Get behind me. Mind the thorns."
-    },
-    "motion": {
-      "bob": 0,
-      "breathe": 0,
-      "tilt": 0.13,
-      "squash": 0.11,
-      "spin": false,
-      "shadow": 0.18,
-      "size": 1
+      "line": "Behind me. Mind the thorns."
     },
     "lines": {
       "hello": [
-        "Wipe your boots. I just swept."
+        "Back in time for planting."
       ],
       "name": [
-        "Burr. I keep the garden here."
+        "I’m Burr. That’s my garden."
       ],
       "work": [
-        "Stand back. I'm digging."
+        "Give it a little room to grow."
       ],
       "waiting": [
-        "There's a note from {chat}. Can you answer it?"
+        "{chat} needs a hand. Can you help?"
       ],
       "done": [
-        "Done. You can put the spade away."
+        "That’ll do nicely!"
       ],
       "error": [
-        "Hit a rock. Give me a hand?"
+        "Oh, crumbs. I’ll have to start again."
       ],
       "wake": [
-        "I wasn't snoring."
+        "Who watered the moss?"
       ],
       "nap": [
-        "Keep an eye on those seedlings."
+        "Wake me when it rains."
       ],
       "bye": [
-        "Take a carrot for the road."
+        "Mind the seedlings."
+      ],
+      "grab": [
+        "Got a spot for me?"
+      ],
+      "shake": [
+        "You’ll shake the berries loose!"
+      ],
+      "fling": [
+        "Over the hedge!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Was that tree always spinning?"
+      ],
+      "tap": [
+        "Yes, sprout?"
+      ],
+      "doubleTap": [
+        "Oh, go on then."
+      ],
+      "tickle": [
+        "Heh! The moss tickles."
+      ],
+      "angry": [
+        "That’s enough poking."
       ],
       "eat": [
-        "Fresh from the patch."
+        "I saved the ripe ones."
       ],
       "dance": [
-        "That's how you tamp the soil."
+        "Watch the seedlings!"
       ]
     },
-    "version": 1,
     "moves": {
       "dance": "dance",
       "eat": "eat",
-      "special": "special"
-    }
+      "special": "special",
+      "grab": "grab",
+      "shake": "shake",
+      "thrown": "thrown",
+      "impact": "impact",
+      "dizzy": "dizzy",
+      "doubleTap": "doubleTap",
+      "look": "look"
+    },
+    "looks": [
+      {
+        "id": "first-frost",
+        "name": "First frost",
+        "palette": {
+          "#245540": "#235467",
+          "#478737": "#398FA2",
+          "#8BCA41": "#80D9E2",
+          "#CEF16B": "#CAFFF3",
+          "#403A50": "#374365",
+          "#726883": "#707FA2",
+          "#FFF3CB": "#FFF5E8",
+          "#E8B989": "#C9D3F0",
+          "#985634": "#89556C",
+          "#FEB849": "#FEBD82",
+          "#FC554B": "#F98BD2",
+          "#B12B43": "#BB4672",
+          "#2B2336": "#29253B",
+          "#FAE7BE": "#F4EEEA",
+          "#30293D": "#2D2C45",
+          "#41384F": "#3A3F5F",
+          "#352C41": "#353147",
+          "#3B344A": "#343B5A",
+          "#FFFCED": "#FFFCF2",
+          "#7DBD3F": "#72CAD5",
+          "#685F79": "#657396",
+          "#443B51": "#44445E",
+          "#362E43": "#303450",
+          "#373246": "#303957",
+          "#FFF5D3": "#FFF7EB",
+          "#E3D7BD": "#E2DDDA",
+          "#4A435A": "#424F71",
+          "#EDC596": "#D4DAEE",
+          "#D0C6A9": "#D0C8C0",
+          "#F6DCB1": "#E9E7EB",
+          "#FFFAE4": "#FFFAF0",
+          "#253336": "#253346",
+          "#FFF7DC": "#FFF9ED",
+          "#665F69": "#5F677F",
+          "#244A3D": "#24495C",
+          "#BEAEA4": "#BCC3DA",
+          "#2B5F3E": "#276073",
+          "#253F3A": "#243E51",
+          "#262833": "#25283B",
+          "#A89D8D": "#A89F9E",
+          "#C7BBAE": "#C6C6CC",
+          "#4D465B": "#4C546E",
+          "#A19986": "#A19B98",
+          "#544C64": "#4E5B7D",
+          "#98D249": "#8FE1E5",
+          "#262333": "#23263B",
+          "#559439": "#479EAF",
+          "#62535B": "#546081",
+          "#407D39": "#358396",
+          "#62A23B": "#55ADBC",
+          "#3E3747": "#3E374F",
+          "#B3A99A": "#AFAEB4",
+          "#8E8480": "#8D9699",
+          "#D9CEB2": "#D7D1CE",
+          "#F1D0A3": "#DFE1ED"
+        }
+      },
+      {
+        "id": "russet",
+        "name": "Russet",
+        "palette": {
+          "#245540": "#80384B",
+          "#478737": "#D85130",
+          "#8BCA41": "#FF9431",
+          "#CEF16B": "#FFE065",
+          "#403A50": "#493341",
+          "#726883": "#865454",
+          "#FFF3CB": "#FFF8DC",
+          "#E8B989": "#FBD6A0",
+          "#985634": "#724761",
+          "#FEB849": "#FFC67C",
+          "#FC554B": "#ECBFFF",
+          "#B12B43": "#9253A5",
+          "#2B2336": "#2D2133",
+          "#FAE7BE": "#FEF1D0",
+          "#30293D": "#342637",
+          "#41384F": "#483243",
+          "#352C41": "#392837",
+          "#3B344A": "#422F3E",
+          "#FFFCED": "#FFFDF0",
+          "#7DBD3F": "#F78731",
+          "#685F79": "#7A4D50",
+          "#443B51": "#4C333E",
+          "#362E43": "#3B2A3A",
+          "#373246": "#3F2D3A",
+          "#FFF5D3": "#FFF9E1",
+          "#E3D7BD": "#E7D7C1",
+          "#4A435A": "#553A45",
+          "#EDC596": "#FCDDAC",
+          "#D0C6A9": "#D0CAB6",
+          "#F6DCB1": "#FDEAC4",
+          "#FFFAE4": "#FFFCEB",
+          "#253336": "#4A283B",
+          "#FFF7DC": "#FFFAE6",
+          "#665F69": "#6D5A60",
+          "#244A3D": "#6E3346",
+          "#BEAEA4": "#B7D8EC",
+          "#2B5F3E": "#923D46",
+          "#253F3A": "#5C2D40",
+          "#262833": "#382235",
+          "#A89D8D": "#A8A097",
+          "#C7BBAE": "#CFB6A6",
+          "#4D465B": "#593A3F",
+          "#A19986": "#A19C90",
+          "#544C64": "#614049",
+          "#98D249": "#FFA33B",
+          "#262333": "#2A202D",
+          "#559439": "#E05E30",
+          "#62535B": "#6D5454",
+          "#407D39": "#C64C35",
+          "#62A23B": "#E86C30",
+          "#3E3747": "#513249",
+          "#B3A99A": "#B6A99E",
+          "#8E8480": "#9E745A",
+          "#D9CEB2": "#DBD1BD",
+          "#F1D0A3": "#FDE4B8"
+        }
+      },
+      {
+        "id": "heather",
+        "name": "Heather",
+        "palette": {
+          "#245540": "#453867",
+          "#478737": "#815697",
+          "#8BCA41": "#BC8CCA",
+          "#CEF16B": "#FFD2F0",
+          "#403A50": "#39334F",
+          "#726883": "#6F6A97",
+          "#FFF3CB": "#F8F0F8",
+          "#E8B989": "#D5C0E7",
+          "#985634": "#995379",
+          "#FEB849": "#FFB555",
+          "#FC554B": "#93EEB4",
+          "#B12B43": "#208076",
+          "#2B2336": "#2A2136",
+          "#FAE7BE": "#F1E6F5",
+          "#30293D": "#2E263C",
+          "#41384F": "#3B324E",
+          "#352C41": "#352C45",
+          "#3B344A": "#352F49",
+          "#FFFCED": "#FEFBF6",
+          "#7DBD3F": "#B081C0",
+          "#685F79": "#645F89",
+          "#443B51": "#433C59",
+          "#362E43": "#312A43",
+          "#373246": "#322D45",
+          "#FFF5D3": "#F9F3F7",
+          "#E3D7BD": "#DDD5E5",
+          "#4A435A": "#443E5D",
+          "#EDC596": "#DCCAEA",
+          "#D0C6A9": "#CBC4CD",
+          "#F6DCB1": "#EADDF1",
+          "#FFFAE4": "#FCF8F6",
+          "#253336": "#322846",
+          "#FFF7DC": "#FBF6F7",
+          "#665F69": "#5F5971",
+          "#244A3D": "#3F335C",
+          "#BEAEA4": "#94EBCE",
+          "#2B5F3E": "#513E71",
+          "#253F3A": "#392D51",
+          "#262833": "#2C223B",
+          "#A89D8D": "#A49CA8",
+          "#C7BBAE": "#C1BAD1",
+          "#4D465B": "#4B4767",
+          "#A19986": "#9D98A1",
+          "#544C64": "#4F496C",
+          "#98D249": "#C99AD2",
+          "#262333": "#232032",
+          "#559439": "#8D61A1",
+          "#62535B": "#584F6D",
+          "#407D39": "#75508D",
+          "#62A23B": "#996CAB",
+          "#3E3747": "#45324F",
+          "#B3A99A": "#ACA4B4",
+          "#8E8480": "#8C8590",
+          "#D9CEB2": "#D2CAD6",
+          "#F1D0A3": "#E3D3EE"
+        }
+      }
+    ],
+    "motion": {
+      "bob": 0.68,
+      "breathe": 0.58,
+      "tilt": 0.16,
+      "squash": 0.13,
+      "shadow": 0.26,
+      "spin": false,
+      "size": 1
+    },
+    "events": {
+      "attention": [
+        {
+          "frame": 3,
+          "fx": "stars",
+          "count": 3
+        }
+      ],
+      "doubleTap": [
+        {
+          "frame": 2,
+          "fx": "hearts",
+          "count": 2
+        }
+      ]
+    },
+    "version": 1
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "look",
+        "ms": 1565,
+        "weight": 1
+      }
+    ]
   }
 }

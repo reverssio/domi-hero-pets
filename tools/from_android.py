@@ -1,14 +1,17 @@
-"""Recover the exact Android-rendered cells and timing from a Pets MCP export.
+"""Recover Android-rendered cells and timing from a Pets MCP export.
 
 The input request comes from the trusted local drawing program. Only read pack.json
 and the exact sprite sheets named in its manifest. Never extract arbitrary files.
 """
 import argparse
+import re
+
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from build import STATES, REACTIONS, MOVES, encode
+from paints import PaintTable
 import rgba
 from rgba import check
 
@@ -16,12 +19,20 @@ def unpack(request, archive, pet):
     cfg = {k: request[k] for k in ('scale', 'pixel_art', 'anchor', 'contentBox', 'roam', 'antigem')}
     check(request['id'] == pet.name, 'Check the source request ID.')
     clips = cfg['animations'] = {}
-    names = STATES + REACTIONS + ['walk'] + MOVES
+    required = set(STATES + REACTIONS + ['walk'] + MOVES)
+    names = list(request['animations'])
+    check(required <= set(names), 'Missing hero clips')
+    check(all(re.fullmatch(r'[A-Za-z0-9_-]{1,116}', name) for name in names), 'Invalid clip name')
+    for key in ('timings', 'tiers', 'sleep', 'hitBoxes', 'bonus', 'idlePool'):
+        if key in request:
+            cfg[key] = request[key]
+    palette = pet / 'src' / 'paints.json'
+    table = None
     with ZipFile(archive) as z, TemporaryDirectory() as tmp:
         check(sum(t.file_size for t in z.infolist()) <= 96*1024**2, 'Too much uncompressed data.')
         manifest = json.loads(z.read('pack.json'))
         check(set(manifest['animations']) == set(request['animations']) == set(names), 'Unexpected clips.')
-        for name in names:
+        for name in ['idle'] + [n for n in names if n != 'idle']:
             spec = manifest['animations'][name]
             artist = request['animations'][name]
             path = Path(tmp) / 'sheet.png'
@@ -30,6 +41,9 @@ def unpack(request, archive, pet):
             fw, fh, cols = spec['frameW'], spec['frameH'], spec['cols']
             check((fw, fh) == (request['width']*cfg['scale'],request['height']*cfg['scale']), 'Wrong resolution')
             check(cols*fw == w and h%fh == 0, 'Check the sheet layout')
+            if name == 'idle' and palette.exists():
+                fixed = json.loads(palette.read_bytes())['fixed']
+                table = PaintTable(fixed, cfg['antigem']['looks'], decoded)
             frames = spec['frames']
             indices = [f['i'] for f in frames]
             ticks = [f['ms'] for f in frames]
@@ -48,6 +62,8 @@ def unpack(request, archive, pet):
                 ox, oy = i%cols*fw,i//cols*fh
                 check(0 <= i and oy+fh <= h, 'Invalid sheet position')
                 cell = b''.join(decoded[4*(j*w+ox):4*(j*w+ox+fw)] for j in range(oy,oy+fh))
+                if table:
+                    cell = table.apply(cell)
                 opaque = [j for j,alpha in enumerate(cell[3::4]) if alpha]
                 check(opaque, f'Blank frame in {name}')
                 margin = min(min(j%fw, fw-1-j%fw,j//fw,fh-1-j//fw) for j in opaque)

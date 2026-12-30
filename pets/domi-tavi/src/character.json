@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 148
+  },
+  "contentBox": {
+    "x": 9,
+    "y": 13,
+    "w": 130,
+    "h": 135
+  },
+  "antigem": {
+    "about": "Tavi carries a spare stamp behind one ear. It’s for the letter you remember just as the post leaves.",
+    "tag": "Storm-kite fox",
+    "emoji": "🦊",
+    "treat": "🍎",
+    "special": {
+      "name": "Tailwind",
+      "anim": "special",
+      "emoji": "🪁",
+      "line": "Hold the string. Here comes a gust!"
+    },
+    "lines": {
+      "hello": [
+        "Any mail for me?"
+      ],
+      "name": [
+        "I’m Tavi. I carry the post."
+      ],
+      "work": [
+        "Let’s get this moving."
+      ],
+      "waiting": [
+        "A note from {chat}. What should I tell them?"
+      ],
+      "done": [
+        "Delivered!"
+      ],
+      "error": [
+        "I took a wrong turn."
+      ],
+      "wake": [
+        "Did the post come?"
+      ],
+      "nap": [
+        "This’ll be a short stop."
+      ],
+      "bye": [
+        "Catch you on the way back."
+      ],
+      "grab": [
+        "Need a lift?"
+      ],
+      "shake": [
+        "Mind the letters!"
+      ],
+      "fling": [
+        "Express delivery!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Which way was I going?"
+      ],
+      "tap": [
+        "Hi, speedy!"
+      ],
+      "doubleTap": [
+        "You got my note!"
+      ],
+      "tickle": [
+        "Hee! My ears!"
+      ],
+      "angry": [
+        "That’s enough, thanks."
+      ],
+      "eat": [
+        "An apple for the road."
+      ],
+      "dance": [
+        "A little tailwind helps."
+      ]
+    }
+  },
+  "timing": {
+    "idle": [
+      225,
+      180,
+      160,
+      160,
+      155,
+      150,
+      145,
+      170,
+      60,
+      90,
+      65,
+      175,
+      155,
+      170,
+      175,
+      190
+    ]
+  }
+}

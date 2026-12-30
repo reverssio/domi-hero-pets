@@ -7,6 +7,7 @@ on:
       - pets/**
       - dist/**
       - tools/**
+      - schema/**
       - index.json
       - README.md
       - .github/workflows/publish.yml
@@ -26,6 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+      - run: python3 -m unittest discover -s tools
       - name: Validate the packs
         run: python3 tools/build.py --check
       - name: Commit any changed downloads before pinning their revisions

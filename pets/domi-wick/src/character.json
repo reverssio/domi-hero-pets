@@ -1,0 +1,86 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 146
+  },
+  "contentBox": {
+    "x": 10,
+    "y": 10,
+    "w": 140,
+    "h": 136
+  },
+  "antigem": {
+    "about": "Wick carries a lantern at noon. You never know when a tunnel will turn up.",
+    "tag": "Lantern moth",
+    "emoji": "🏮",
+    "treat": "🍯",
+    "special": {
+      "name": "Lantern Trail",
+      "anim": "special",
+      "emoji": "🏮",
+      "line": "Mind the step. Follow my light."
+    },
+    "lines": {
+      "hello": [
+        "It’s cozy in here."
+      ],
+      "name": [
+        "I’m Wick. I scout ahead."
+      ],
+      "work": [
+        "A turn of the key should do it."
+      ],
+      "waiting": [
+        "A letter from {chat}. Will you take it?"
+      ],
+      "done": [
+        "Made it!"
+      ],
+      "error": [
+        "My light went out."
+      ],
+      "wake": [
+        "Is it dusk yet?"
+      ],
+      "nap": [
+        "Leave a little light on?"
+      ],
+      "bye": [
+        "See you at the next bend."
+      ],
+      "grab": [
+        "Going my way?"
+      ],
+      "shake": [
+        "Easy on the wings!"
+      ],
+      "fling": [
+        "That’s quite a breeze!"
+      ],
+      "ouch": [
+        "Bump!"
+      ],
+      "dizzy": [
+        "How many lanterns am I holding?"
+      ],
+      "tap": [
+        "Hello there."
+      ],
+      "doubleTap": [
+        "You came back!"
+      ],
+      "tickle": [
+        "Hee! That’s my tickly spot."
+      ],
+      "angry": [
+        "I need a little space."
+      ],
+      "eat": [
+        "Just a drop of honey."
+      ],
+      "dance": [
+        "A firefly taught me this step."
+      ]
+    }
+  }
+}

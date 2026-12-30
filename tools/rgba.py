@@ -14,7 +14,10 @@ def check(condition, message):
 def read(path, *, decode=True):
     check(not path.is_symlink() and path.stat().st_size <= 12 * 1024**2,
           f"{path}: expected a PNG file up to 12 MiB")
-    data = path.read_bytes()
+    return read_bytes(path.read_bytes(), path, decode=decode)
+
+
+def read_bytes(data, path, *, decode=True):
     check(data.startswith(SIGNATURE), f"{path}: invalid PNG signature")
     chunks = bytearray()
     offset = len(SIGNATURE)

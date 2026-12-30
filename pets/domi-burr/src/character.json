@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 146
+  },
+  "contentBox": {
+    "x": 7,
+    "y": 9,
+    "w": 146,
+    "h": 137
+  },
+  "antigem": {
+    "about": "Burr claims the birds keep stealing his berries. He leaves a bowl out for them every morning.",
+    "tag": "Moss badger",
+    "emoji": "🦡",
+    "treat": "🫐",
+    "special": {
+      "name": "Bramble Bank",
+      "anim": "special",
+      "emoji": "🌿",
+      "line": "Behind me. Mind the thorns."
+    },
+    "lines": {
+      "hello": [
+        "Back in time for planting."
+      ],
+      "name": [
+        "I’m Burr. That’s my garden."
+      ],
+      "work": [
+        "Give it a little room to grow."
+      ],
+      "waiting": [
+        "{chat} needs a hand. Can you help?"
+      ],
+      "done": [
+        "That’ll do nicely!"
+      ],
+      "error": [
+        "Oh, crumbs. I’ll have to start again."
+      ],
+      "wake": [
+        "Who watered the moss?"
+      ],
+      "nap": [
+        "Wake me when it rains."
+      ],
+      "bye": [
+        "Mind the seedlings."
+      ],
+      "grab": [
+        "Got a spot for me?"
+      ],
+      "shake": [
+        "You’ll shake the berries loose!"
+      ],
+      "fling": [
+        "Over the hedge!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Was that tree always spinning?"
+      ],
+      "tap": [
+        "Yes, sprout?"
+      ],
+      "doubleTap": [
+        "Oh, go on then."
+      ],
+      "tickle": [
+        "Heh! The moss tickles."
+      ],
+      "angry": [
+        "That’s enough poking."
+      ],
+      "eat": [
+        "I saved the ripe ones."
+      ],
+      "dance": [
+        "Watch the seedlings!"
+      ]
+    }
+  },
+  "timing": {
+    "idle": [
+      225,
+      180,
+      160,
+      60,
+      90,
+      65,
+      145,
+      170,
+      180,
+      175,
+      180,
+      175,
+      155,
+      170,
+      175,
+      190
+    ]
+  }
+}

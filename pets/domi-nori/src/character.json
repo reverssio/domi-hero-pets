@@ -1,0 +1,106 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 146
+  },
+  "contentBox": {
+    "x": 11,
+    "y": 10,
+    "w": 137,
+    "h": 136
+  },
+  "antigem": {
+    "about": "Nori hums while she works. Her favorite shell has a tiny pink room inside.",
+    "tag": "Tide-glass otter",
+    "emoji": "🦦",
+    "treat": "🍙",
+    "special": {
+      "name": "Sea Stitch",
+      "anim": "special",
+      "emoji": "🫧",
+      "line": "Hold still, little crack."
+    },
+    "lines": {
+      "hello": [
+        "Hear the tide?"
+      ],
+      "name": [
+        "I’m Nori. I mend tide glass."
+      ],
+      "work": [
+        "One stitch at a time."
+      ],
+      "waiting": [
+        "I hear {chat} calling. Can you answer?"
+      ],
+      "done": [
+        "There we go!"
+      ],
+      "error": [
+        "I missed a stitch."
+      ],
+      "wake": [
+        "Is the tide in?"
+      ],
+      "nap": [
+        "I’ll float here a while."
+      ],
+      "bye": [
+        "See you downstream."
+      ],
+      "grab": [
+        "Where are we headed?"
+      ],
+      "shake": [
+        "Careful with my glass!"
+      ],
+      "fling": [
+        "Diving in!"
+      ],
+      "ouch": [
+        "Ouch!"
+      ],
+      "dizzy": [
+        "I think the shore’s moving."
+      ],
+      "tap": [
+        "Was that you?"
+      ],
+      "doubleTap": [
+        "A hug for me?"
+      ],
+      "tickle": [
+        "Ha! My whiskers!"
+      ],
+      "angry": [
+        "Please let me be."
+      ],
+      "eat": [
+        "Kelp rolls are my favorite."
+      ],
+      "dance": [
+        "Keep time with the tide."
+      ]
+    }
+  },
+  "timing": {
+    "idle": [
+      240,
+      200,
+      180,
+      140,
+      65,
+      85,
+      65,
+      160,
+      145,
+      170,
+      210,
+      160,
+      125,
+      195,
+      185,
+      170
+    ]
+  }
+}

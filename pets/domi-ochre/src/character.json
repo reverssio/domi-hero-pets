@@ -1,0 +1,86 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 149
+  },
+  "contentBox": {
+    "x": 7,
+    "y": 8,
+    "w": 126,
+    "h": 142
+  },
+  "antigem": {
+    "emoji": "🧭",
+    "tag": "Compass hoopoe",
+    "treat": "🍒",
+    "about": "Ochre always takes the long way home. Last time it led to a cherry tree.",
+    "special": {
+      "name": "Sky Atlas",
+      "anim": "special",
+      "emoji": "🧭",
+      "line": "Follow the stars back to camp."
+    },
+    "lines": {
+      "hello": [
+        "Any new trails today?"
+      ],
+      "name": [
+        "I’m Ochre. I draw the maps."
+      ],
+      "tap": [
+        "That tickles my feathers."
+      ],
+      "doubleTap": [
+        "Found you!"
+      ],
+      "tickle": [
+        "Ha! Not under the wing!"
+      ],
+      "angry": [
+        "Mind the crest."
+      ],
+      "work": [
+        "I’ll mark that turn."
+      ],
+      "waiting": [
+        "Which way next? {chat} needs you."
+      ],
+      "done": [
+        "There it is!"
+      ],
+      "error": [
+        "I lost the trail."
+      ],
+      "wake": [
+        "Is it morning already?"
+      ],
+      "nap": [
+        "A little rest by the creek."
+      ],
+      "bye": [
+        "Meet you at the bend."
+      ],
+      "grab": [
+        "Going somewhere?"
+      ],
+      "fling": [
+        "Shortcut!"
+      ],
+      "shake": [
+        "Easy with the compass!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Which way is north again?"
+      ],
+      "dance": [
+        "A hop to the east, a hop to the west."
+      ],
+      "eat": [
+        "From my favorite cherry tree."
+      ]
+    }
+  }
+}

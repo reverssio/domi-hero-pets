@@ -1,0 +1,104 @@
+{
+  "anchor": {
+    "x": 80,
+    "baseline": 146
+  },
+  "contentBox": {
+    "x": 10,
+    "y": 10,
+    "w": 140,
+    "h": 136
+  },
+  "antigem": {
+    "about": "Rivet winds his clock before breakfast. He’s been two minutes early to everything ever since.",
+    "tag": "Clockwork tortoise",
+    "emoji": "🐢",
+    "treat": "🍓",
+    "special": {
+      "name": "Borrowed Second",
+      "anim": "special",
+      "emoji": "⏱️",
+      "line": "Let’s pause the rain."
+    },
+    "lines": {
+      "hello": [
+        "Right on time."
+      ],
+      "name": [
+        "I’m Rivet. I keep watch."
+      ],
+      "work": [
+        "Steady now."
+      ],
+      "waiting": [
+        "{chat} is waiting for you."
+      ],
+      "done": [
+        "Done with time to spare!"
+      ],
+      "error": [
+        "Something slipped."
+      ],
+      "wake": [
+        "What time is it?"
+      ],
+      "nap": [
+        "Just five minutes."
+      ],
+      "bye": [
+        "Same time tomorrow?"
+      ],
+      "grab": [
+        "Off we go."
+      ],
+      "shake": [
+        "Mind the clock!"
+      ],
+      "fling": [
+        "Fastest I’ve ever gone!"
+      ],
+      "ouch": [
+        "Clunk!"
+      ],
+      "dizzy": [
+        "My clock’s going backwards!"
+      ],
+      "tap": [
+        "You rang?"
+      ],
+      "doubleTap": [
+        "Twice for luck!"
+      ],
+      "tickle": [
+        "Ha! Even the shell tickles."
+      ],
+      "angry": [
+        "One knock will do."
+      ],
+      "eat": [
+        "A strawberry break."
+      ],
+      "dance": [
+        "I’ll count us in."
+      ]
+    }
+  },
+  "timing": {
+    "special": [
+      175,
+      165,
+      130,
+      120,
+      110,
+      200,
+      200,
+      200,
+      200,
+      200,
+      120,
+      145,
+      145,
+      170
+    ]
+  }
+}

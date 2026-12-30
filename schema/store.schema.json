@@ -27,6 +27,7 @@
       "type": "array", "maxItems": 8,
       "items": {"type": "string", "minLength": 1, "maxLength": 24}
     },
+    "animated_preview": {"type": "boolean", "default": false},
     "emoji": {"type": "string", "minLength": 1, "maxLength": 8},
     "source": {"type": "string", "pattern": "^https://github\\.com/reverssio/domi-hero-pets/tree/main/pets/domi-[a-z0-9-]+$"}
   }

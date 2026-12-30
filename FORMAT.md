@@ -15,6 +15,7 @@ pets/domi-example/
     frames/idle/01.png
     ...other frame folders and the original SVGs or drawing program
   preview.png
+  motion.png     (optional)
   pack/
     pack.json
     idle.png
@@ -45,7 +46,7 @@ Write `store.json` with your actual author credit. The [listing schema](schema/s
 
 Export non-interlaced 8-bit RGBA PNGs. Keep each side at 512 px or less and every frame the same size. Number the files with leading zeros. Draw a new pose when the action changes. For instance, a pet waiting for an answer might sit up and tilt its head. A finished turn calls for a different gesture.
 
-Use these exact animation names in `src/build.json`.
+Use these names for the required clips in `src/build.json`.
 
 | Group | Names |
 |---|---|
@@ -54,6 +55,36 @@ Use these exact animation names in `src/build.json`.
 | Needs an answer, finished, failed | `notification`, `attention`, `error` |
 | Touch | `tapLeft`, `tapRight`, `tickle`, `annoyed`, `drag` |
 | Walking and tricks | `walk`, `dance`, `eat`, `special` |
+
+### Optional reactions and skins
+
+Keep the 19 required clips. A pack can include extra drawings, even when older clients do not know when to play them. The packer adds a matching entry to `antigem.moves` for each of these clips unless you specify another mapping.
+
+| Clip | Playback |
+|---|---|
+| `grab`, `shake` | Surprise for the first 280 ms of a grab, then drag. Shake can interrupt either pose. |
+| `thrown` | Loop in flight. Face the direction specified in `roam.faces`. |
+| `impact` | Land and recoil over 320 ms. |
+| `dizzy` | Play through recovery once. Domi stretches the timing to match the dizzy state. Use `error` for a failed turn. |
+| `doubleTap` | React to two contacts. The user's assigned action stays available. |
+
+Place variations in `idlePool.anims`. Each entry names an `anim` and can include `ms` and `weight`. A frame event in `antigem.events` refers to a zero-based **playback step**, so a repeated drawing can carry an effect on just one appearance. Keep dialogue short enough to read during the pose.
+
+The unmodified artwork is the first skin. Give the alternatives stable IDs in `antigem.looks`. The first color should be the most visible coat or feather color.
+
+```json
+{"id":"sea-glass","name":"Sea glass","palette":{"#FFB343":"#6DD6BE","#F47B34":"#319C98"}}
+```
+
+Use up to eight alternatives, with 1–64 distinct hex RGB pairs per palette. Keep the eyes and outlines out of the list. Existing numeric looks still work. For the optional edge treatment during Android import, put the fixed paints in `src/paints.json` as an object such as `{"fixed":["#352334","#FFFFEE"]}`. All skins must use the same ordered source colors. The importer reserves the solids, samples the idle sheet for common edge blends and adds a matching recipe for each blend to every skin. This keeps the alpha channel intact and avoids shipping a second set of sheets.
+
+### Animated store previews
+
+Set `"animated_preview": true` in `store.json`. The packer writes both the first idle cell to `preview.png` and a second file, `motion.png`, with the looping idle sequence. Each PNG must fit within 512 × 512 pixels and 400,000 bytes. The second file stays outside the download ZIP. The tools pick an integer reduction factor and weight colors by alpha. They check for missing drawings, invalid timing and stale strips.
+
+The optional `preview_motion` field in each [catalog entry](schema/index.schema.json) contains the PNG path, pinned commit, SHA-256, cell width and height, column count and matching lists of frame indices and durations. Use at most 64 cells and 128 playback steps, each 40–5000 ms. The row count follows from the highest frame index. Older clients can ignore this field and display the regular preview. Commit both images with the ZIP before generating the index.
+
+### Timing example
 
 This excerpt shows timing for two clips on a 256 × 256 px canvas. Add the remaining clips and speech before packing. At scale 2 the coordinates use a 128 × 128 grid. Put the anchor on the body's center line at foot level. The content box controls the body's size and default touch area. Exclude stray effects and shadows from that box.
 
@@ -70,7 +101,7 @@ This excerpt shows timing for two clips on a 256 × 256 px canvas. Add the remai
   "roam": {"anim": "walk", "faces": "right"},
   "antigem": {
     "special": {"name": "Move name", "anim": "special", "line": "Here goes!"},
-    "motion": {"bob": 0, "breathe": 0, "tilt": 0.25, "squash": 0.2, "spin": false},
+    "motion": {"bob": 0.65, "breathe": 0.52, "tilt": 0.25, "squash": 0.2, "spin": false},
     "lines": {"waiting": ["Can you take a look at {chat}?"]}
   }
 }
@@ -110,7 +141,7 @@ python3 tools/frames_to_pack.py pets/domi-wick
 python3 tools/build.py --check
 ```
 
-The importer checks the frame times, dimensions, loop flags and clear margins before it writes the build description. Look through the diff for obsolete PNGs if you removed poses.
+The importer accepts additional named clips and checks frame times, dimensions, loop flags and clear margins before it writes the build description. Look through the diff for obsolete PNGs if you removed poses.
 
 ## Publish and update
 

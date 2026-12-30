@@ -8,7 +8,8 @@ import re
 import sys
 import zlib
 
-from build import STATES, MOVES, REACTIONS, metadata, encode, validate_bindings, validate_pack
+from build import OPTIONAL_MOVES, STATES, MOVES, REACTIONS, metadata, encode, validate_bindings, validate_pack
+import filmstrip
 import rgba
 from rgba import check
 
@@ -87,6 +88,9 @@ def build_pet(pet):
     ext = dict(cfg["antigem"])
     ext["version"] = 1
     ext.setdefault("moves", {}).update({name: name for name in MOVES})
+    for name in OPTIONAL_MOVES:
+        if name in clips:
+            ext["moves"].setdefault(name, name)
     ext["special"].setdefault("anim", "special")
     manifest = {
         "schema": 1, "id": store["id"], "name": store["name"],
@@ -108,6 +112,9 @@ def build_pet(pet):
         (out / file).write_bytes(png)
     (out / "pack.json").write_bytes(encode(manifest))
     (pet / "preview.png").write_bytes(preview)
+    if store.get("animated_preview", False):
+        png, _ = filmstrip.make(pet, manifest)
+        (pet / "motion.png").write_bytes(png)
     validate_pack(pet, store)
 
 

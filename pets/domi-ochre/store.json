@@ -2,10 +2,20 @@
   "$schema": "../../schema/store.schema.json",
   "id": "domi-ochre",
   "name": "Ochre",
-  "version": "1.0.0",
-  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "reverssio",
+      "github": "reverssio"
+    }
+  ],
   "license": "CC-BY-4.0",
-  "description": "Ochre is a hoopoe who maps every bend in the trail. Watch the tip of that long bill dot a map while you work. In Sky Atlas, a flick of the crest draws a route in the air.",
+  "description": "Ochre maps the paths other birds fly over. After a hard landing, the compass spins. Sky Atlas draws a route between the stars.",
   "emoji": "🧭",
-  "tags": ["hoopoe", "compass", "mapmaker"]
+  "tags": [
+    "hoopoe",
+    "compass",
+    "mapmaker"
+  ],
+  "animated_preview": true
 }

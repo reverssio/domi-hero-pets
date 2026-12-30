@@ -2,10 +2,20 @@
   "$schema": "../../schema/store.schema.json",
   "id": "domi-burr",
   "name": "Burr",
-  "version": "1.0.0",
-  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "reverssio",
+      "github": "reverssio"
+    }
+  ],
   "license": "CC-BY-4.0",
-  "description": "Burr grows moss on his shoulders and grumbles when you step on the seedlings. His Bramble Bank weaves a little shield out of roots.",
+  "description": "Burr grows a garden on his shoulders. He fusses over each new shoot. Bramble Bank brings up a tangle of roots to shelter his seedlings.",
   "emoji": "🦡",
-  "tags": ["badger", "moss", "gardener"]
+  "tags": [
+    "badger",
+    "moss",
+    "gardener"
+  ],
+  "animated_preview": true
 }

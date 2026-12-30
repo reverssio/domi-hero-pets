@@ -5,7 +5,7 @@
   "author": "reverssio",
   "license": "CC-BY-4.0",
   "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-tavi",
-  "description": "Tavi races the rain to get your letters home dry. This storm-kite fox can stamp a letter with one paw and juggle three more. Try Tailwind and watch what the wind folds up.",
+  "description": "Tavi is a storm-kite fox with a satchel full of letters. A tailwind helps on the long routes. Watch what happens when a gust catches the mail.",
   "pixelArt": false,
   "scale": 1,
   "canvas": {
@@ -14,17 +14,96 @@
   },
   "anchor": {
     "x": 80,
-    "baseline": 139
+    "baseline": 148
   },
   "contentBox": {
-    "x": 5,
-    "y": 10,
-    "w": 147,
-    "h": 130
+    "x": 9,
+    "y": 13,
+    "w": 130,
+    "h": 135
   },
   "animations": {
     "idle": {
       "sheet": "idle.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 225
+        },
+        {
+          "i": 1,
+          "ms": 180
+        },
+        {
+          "i": 2,
+          "ms": 160
+        },
+        {
+          "i": 3,
+          "ms": 160
+        },
+        {
+          "i": 4,
+          "ms": 155
+        },
+        {
+          "i": 5,
+          "ms": 150
+        },
+        {
+          "i": 6,
+          "ms": 145
+        },
+        {
+          "i": 7,
+          "ms": 170
+        },
+        {
+          "i": 8,
+          "ms": 60
+        },
+        {
+          "i": 9,
+          "ms": 90
+        },
+        {
+          "i": 10,
+          "ms": 65
+        },
+        {
+          "i": 11,
+          "ms": 175
+        },
+        {
+          "i": 12,
+          "ms": 155
+        },
+        {
+          "i": 13,
+          "ms": 170
+        },
+        {
+          "i": 14,
+          "ms": 175
+        },
+        {
+          "i": 15,
+          "ms": 190
+        }
+      ]
+    },
+    "thinking": {
+      "sheet": "thinking.png",
       "frameW": 160,
       "frameH": 160,
       "cols": 1,
@@ -38,58 +117,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 1180
+          "ms": 240
         },
         {
           "i": 1,
-          "ms": 570
+          "ms": 155
         },
         {
           "i": 2,
-          "ms": 420
+          "ms": 180
         },
         {
           "i": 3,
-          "ms": 105
+          "ms": 170
         },
         {
           "i": 4,
-          "ms": 460
+          "ms": 215
         },
         {
-          "i": 1,
-          "ms": 810
-        }
-      ]
-    },
-    "thinking": {
-      "sheet": "thinking.png",
-      "frameW": 160,
-      "frameH": 160,
-      "cols": 2,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 160,
-        "h": 160
-      },
-      "loop": true,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 520
+          "i": 5,
+          "ms": 165
         },
         {
-          "i": 1,
-          "ms": 360
-        },
-        {
-          "i": 2,
-          "ms": 590
-        },
-        {
-          "i": 3,
-          "ms": 240
+          "i": 6,
+          "ms": 180
         }
       ]
     },
@@ -108,27 +160,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 260
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 125
+          "ms": 110
         },
         {
           "i": 2,
-          "ms": 145
+          "ms": 95
         },
         {
           "i": 3,
-          "ms": 215
+          "ms": 90
         },
         {
-          "i": 2,
-          "ms": 145
+          "i": 4,
+          "ms": 110
         },
         {
-          "i": 1,
+          "i": 5,
           "ms": 105
+        },
+        {
+          "i": 6,
+          "ms": 90
+        },
+        {
+          "i": 7,
+          "ms": 110
         }
       ]
     },
@@ -147,51 +207,39 @@
       "frames": [
         {
           "i": 0,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 1,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 2,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 3,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 4,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 5,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 6,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 7,
-          "ms": 114
+          "ms": 110
         },
         {
           "i": 8,
-          "ms": 114
-        },
-        {
-          "i": 9,
-          "ms": 114
-        },
-        {
-          "i": 10,
-          "ms": 114
-        },
-        {
-          "i": 11,
-          "ms": 114
+          "ms": 110
         }
       ]
     },
@@ -210,35 +258,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 138
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 138
+          "ms": 115
         },
         {
           "i": 2,
-          "ms": 138
+          "ms": 95
         },
         {
           "i": 3,
-          "ms": 138
+          "ms": 115
         },
         {
           "i": 4,
-          "ms": 138
+          "ms": 130
         },
         {
           "i": 5,
-          "ms": 138
+          "ms": 115
         },
         {
           "i": 6,
-          "ms": 138
+          "ms": 95
         },
         {
           "i": 7,
-          "ms": 138
+          "ms": 115
         }
       ]
     },
@@ -246,7 +294,7 @@
       "sheet": "notification.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -254,72 +302,6 @@
         "h": 160
       },
       "loop": true,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 600
-        },
-        {
-          "i": 1,
-          "ms": 360
-        },
-        {
-          "i": 0,
-          "ms": 490
-        },
-        {
-          "i": 2,
-          "ms": 300
-        }
-      ]
-    },
-    "attention": {
-      "sheet": "attention.png",
-      "frameW": 160,
-      "frameH": 160,
-      "cols": 1,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 160,
-        "h": 160
-      },
-      "loop": false,
-      "frames": [
-        {
-          "i": 0,
-          "ms": 110
-        },
-        {
-          "i": 1,
-          "ms": 145
-        },
-        {
-          "i": 2,
-          "ms": 610
-        },
-        {
-          "i": 1,
-          "ms": 180
-        },
-        {
-          "i": 0,
-          "ms": 230
-        }
-      ]
-    },
-    "error": {
-      "sheet": "error.png",
-      "frameW": 160,
-      "frameH": 160,
-      "cols": 1,
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 160,
-        "h": 160
-      },
-      "loop": false,
       "frames": [
         {
           "i": 0,
@@ -327,19 +309,129 @@
         },
         {
           "i": 1,
-          "ms": 130
+          "ms": 135
         },
+        {
+          "i": 2,
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
+          "ms": 185
+        },
+        {
+          "i": 5,
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 145
+        },
+        {
+          "i": 7,
+          "ms": 180
+        }
+      ]
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
         {
           "i": 0,
           "ms": 140
         },
         {
+          "i": 1,
+          "ms": 125
+        },
+        {
           "i": 2,
-          "ms": 190
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 145
+        },
+        {
+          "i": 4,
+          "ms": 220
+        },
+        {
+          "i": 5,
+          "ms": 235
+        },
+        {
+          "i": 6,
+          "ms": 280
+        },
+        {
+          "i": 7,
+          "ms": 435
         },
         {
           "i": 0,
-          "ms": 620
+          "ms": 500
+        }
+      ]
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 225
+        },
+        {
+          "i": 2,
+          "ms": 260
+        },
+        {
+          "i": 3,
+          "ms": 335
+        },
+        {
+          "i": 4,
+          "ms": 460
+        },
+        {
+          "i": 5,
+          "ms": 500
+        },
+        {
+          "i": 6,
+          "ms": 345
+        },
+        {
+          "i": 7,
+          "ms": 255
         }
       ]
     },
@@ -347,7 +439,7 @@
       "sheet": "sleeping.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -358,19 +450,27 @@
       "frames": [
         {
           "i": 0,
-          "ms": 870
+          "ms": 410
         },
         {
           "i": 1,
-          "ms": 650
-        },
-        {
-          "i": 0,
-          "ms": 990
+          "ms": 380
         },
         {
           "i": 2,
-          "ms": 750
+          "ms": 380
+        },
+        {
+          "i": 3,
+          "ms": 410
+        },
+        {
+          "i": 4,
+          "ms": 380
+        },
+        {
+          "i": 5,
+          "ms": 380
         }
       ]
     },
@@ -389,27 +489,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 190
+          "ms": 260
         },
         {
           "i": 1,
-          "ms": 140
+          "ms": 195
         },
         {
           "i": 2,
-          "ms": 100
+          "ms": 180
         },
         {
           "i": 3,
-          "ms": 280
+          "ms": 225
         },
         {
           "i": 4,
-          "ms": 170
+          "ms": 290
         },
         {
           "i": 5,
-          "ms": 180
+          "ms": 260
+        },
+        {
+          "i": 6,
+          "ms": 190
+        },
+        {
+          "i": 7,
+          "ms": 200
         }
       ]
     },
@@ -428,23 +536,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 80
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 100
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 210
+          "ms": 155
         },
         {
           "i": 3,
-          "ms": 115
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 100
+          "ms": 180
         }
       ]
     },
@@ -463,23 +571,23 @@
       "frames": [
         {
           "i": 0,
-          "ms": 80
+          "ms": 85
         },
         {
           "i": 1,
-          "ms": 100
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 210
+          "ms": 155
         },
         {
           "i": 3,
-          "ms": 115
+          "ms": 195
         },
         {
           "i": 0,
-          "ms": 100
+          "ms": 180
         }
       ]
     },
@@ -498,31 +606,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 108
+          "ms": 110
         },
         {
           "i": 1,
-          "ms": 108
+          "ms": 105
         },
         {
           "i": 2,
-          "ms": 108
+          "ms": 110
         },
         {
           "i": 3,
-          "ms": 108
+          "ms": 95
         },
         {
           "i": 4,
-          "ms": 108
+          "ms": 95
         },
         {
           "i": 5,
-          "ms": 108
+          "ms": 130
         },
         {
           "i": 0,
-          "ms": 108
+          "ms": 155
         }
       ]
     },
@@ -541,23 +649,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 125
+          "ms": 150
         },
         {
           "i": 1,
-          "ms": 165
-        },
-        {
-          "i": 0,
-          "ms": 120
+          "ms": 145
         },
         {
           "i": 2,
-          "ms": 215
+          "ms": 195
         },
         {
-          "i": 0,
-          "ms": 425
+          "i": 3,
+          "ms": 270
+        },
+        {
+          "i": 4,
+          "ms": 410
+        },
+        {
+          "i": 5,
+          "ms": 365
+        },
+        {
+          "i": 6,
+          "ms": 210
         }
       ]
     },
@@ -565,7 +681,7 @@
       "sheet": "drag.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 2,
+      "cols": 1,
       "box": {
         "x": 0,
         "y": 0,
@@ -576,27 +692,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 158
+          "ms": 130
         },
         {
           "i": 1,
-          "ms": 158
+          "ms": 125
         },
         {
           "i": 2,
-          "ms": 158
+          "ms": 155
         },
         {
           "i": 3,
-          "ms": 158
+          "ms": 126
         },
         {
           "i": 4,
-          "ms": 158
+          "ms": 120
         },
         {
           "i": 5,
-          "ms": 158
+          "ms": 160
+        },
+        {
+          "i": 6,
+          "ms": 134
         }
       ]
     },
@@ -615,35 +735,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 1,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 2,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 3,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 4,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 5,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 6,
-          "ms": 116
+          "ms": 104
         },
         {
           "i": 7,
-          "ms": 116
+          "ms": 104
         }
       ]
     },
@@ -651,7 +771,7 @@
       "sheet": "dance.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 1,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -662,35 +782,35 @@
       "frames": [
         {
           "i": 0,
-          "ms": 138
+          "ms": 125
         },
         {
           "i": 1,
-          "ms": 138
+          "ms": 102
         },
         {
           "i": 2,
-          "ms": 138
-        },
-        {
-          "i": 1,
-          "ms": 138
-        },
-        {
-          "i": 0,
-          "ms": 138
+          "ms": 115
         },
         {
           "i": 3,
-          "ms": 138
+          "ms": 108
         },
         {
           "i": 4,
-          "ms": 138
+          "ms": 125
         },
         {
-          "i": 3,
-          "ms": 138
+          "i": 5,
+          "ms": 105
+        },
+        {
+          "i": 6,
+          "ms": 115
+        },
+        {
+          "i": 7,
+          "ms": 105
         }
       ]
     },
@@ -709,31 +829,31 @@
       "frames": [
         {
           "i": 0,
-          "ms": 320
+          "ms": 230
         },
         {
           "i": 1,
-          "ms": 125
+          "ms": 235
         },
         {
           "i": 2,
-          "ms": 100
+          "ms": 240
         },
         {
           "i": 3,
-          "ms": 190
+          "ms": 315
         },
         {
           "i": 4,
-          "ms": 175
+          "ms": 410
         },
         {
           "i": 5,
-          "ms": 120
+          "ms": 350
         },
         {
           "i": 6,
-          "ms": 350
+          "ms": 320
         }
       ]
     },
@@ -741,7 +861,7 @@
       "sheet": "special.png",
       "frameW": 160,
       "frameH": 160,
-      "cols": 3,
+      "cols": 2,
       "box": {
         "x": 0,
         "y": 0,
@@ -752,19 +872,19 @@
       "frames": [
         {
           "i": 0,
-          "ms": 160
+          "ms": 180
         },
         {
           "i": 1,
-          "ms": 125
+          "ms": 185
         },
         {
           "i": 2,
-          "ms": 120
+          "ms": 130
         },
         {
           "i": 3,
-          "ms": 115
+          "ms": 120
         },
         {
           "i": 4,
@@ -772,35 +892,368 @@
         },
         {
           "i": 5,
-          "ms": 185
+          "ms": 135
         },
         {
           "i": 6,
-          "ms": 260
+          "ms": 150
         },
         {
           "i": 7,
-          "ms": 190
-        },
-        {
-          "i": 8,
           "ms": 185
         },
         {
+          "i": 8,
+          "ms": 230
+        },
+        {
           "i": 9,
-          "ms": 155
+          "ms": 275
         },
         {
           "i": 10,
-          "ms": 140
+          "ms": 195
         },
         {
           "i": 11,
-          "ms": 120
+          "ms": 170
+        },
+        {
+          "i": 12,
+          "ms": 160
+        },
+        {
+          "i": 13,
+          "ms": 185
+        }
+      ]
+    },
+    "grab": {
+      "sheet": "grab.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 60
+        },
+        {
+          "i": 1,
+          "ms": 60
+        },
+        {
+          "i": 2,
+          "ms": 70
         },
         {
           "i": 0,
-          "ms": 200
+          "ms": 90
+        }
+      ]
+    },
+    "shake": {
+      "sheet": "shake.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 78
+        },
+        {
+          "i": 2,
+          "ms": 88
+        },
+        {
+          "i": 3,
+          "ms": 85
+        },
+        {
+          "i": 4,
+          "ms": 80
+        },
+        {
+          "i": 5,
+          "ms": 87
+        }
+      ]
+    },
+    "thrown": {
+      "sheet": "thrown.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 85
+        },
+        {
+          "i": 1,
+          "ms": 65
+        },
+        {
+          "i": 2,
+          "ms": 60
+        },
+        {
+          "i": 3,
+          "ms": 65
+        },
+        {
+          "i": 4,
+          "ms": 88
+        },
+        {
+          "i": 5,
+          "ms": 67
+        },
+        {
+          "i": 6,
+          "ms": 63
+        },
+        {
+          "i": 7,
+          "ms": 57
+        }
+      ]
+    },
+    "impact": {
+      "sheet": "impact.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 42
+        },
+        {
+          "i": 1,
+          "ms": 63
+        },
+        {
+          "i": 2,
+          "ms": 58
+        },
+        {
+          "i": 3,
+          "ms": 72
+        },
+        {
+          "i": 4,
+          "ms": 85
+        }
+      ]
+    },
+    "dizzy": {
+      "sheet": "dizzy.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 3,
+          "ms": 110
+        },
+        {
+          "i": 4,
+          "ms": 110
+        },
+        {
+          "i": 5,
+          "ms": 110
+        },
+        {
+          "i": 6,
+          "ms": 110
+        },
+        {
+          "i": 7,
+          "ms": 110
+        },
+        {
+          "i": 8,
+          "ms": 110
+        },
+        {
+          "i": 9,
+          "ms": 110
+        },
+        {
+          "i": 10,
+          "ms": 110
+        },
+        {
+          "i": 11,
+          "ms": 110
+        },
+        {
+          "i": 12,
+          "ms": 110
+        },
+        {
+          "i": 13,
+          "ms": 110
+        },
+        {
+          "i": 14,
+          "ms": 110
+        },
+        {
+          "i": 15,
+          "ms": 110
+        },
+        {
+          "i": 16,
+          "ms": 110
+        },
+        {
+          "i": 17,
+          "ms": 110
+        },
+        {
+          "i": 18,
+          "ms": 110
+        },
+        {
+          "i": 19,
+          "ms": 210
+        }
+      ]
+    },
+    "doubleTap": {
+      "sheet": "doubleTap.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 1,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 95
+        },
+        {
+          "i": 1,
+          "ms": 100
+        },
+        {
+          "i": 2,
+          "ms": 125
+        },
+        {
+          "i": 3,
+          "ms": 165
+        },
+        {
+          "i": 4,
+          "ms": 130
+        },
+        {
+          "i": 0,
+          "ms": 135
+        }
+      ]
+    },
+    "look": {
+      "sheet": "look.png",
+      "frameW": 160,
+      "frameH": 160,
+      "cols": 2,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 160
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 155
+        },
+        {
+          "i": 2,
+          "ms": 195
+        },
+        {
+          "i": 3,
+          "ms": 330
+        },
+        {
+          "i": 4,
+          "ms": 240
+        },
+        {
+          "i": 5,
+          "ms": 190
+        },
+        {
+          "i": 0,
+          "ms": 235
         }
       ]
     }
@@ -849,65 +1302,318 @@
     "faces": "right"
   },
   "antigem": {
-    "emoji": "🦊",
+    "about": "Tavi carries a spare stamp behind one ear. It’s for the letter you remember just as the post leaves.",
     "tag": "Storm-kite fox",
+    "emoji": "🦊",
     "treat": "🍎",
-    "about": "Tavi carries Domi's mail. One pocket in that satchel is just for apple cores.",
     "special": {
       "name": "Tailwind",
       "anim": "special",
       "emoji": "🪁",
       "line": "Hold the string. Here comes a gust!"
     },
+    "lines": {
+      "hello": [
+        "Any mail for me?"
+      ],
+      "name": [
+        "I’m Tavi. I carry the post."
+      ],
+      "work": [
+        "Let’s get this moving."
+      ],
+      "waiting": [
+        "A note from {chat}. What should I tell them?"
+      ],
+      "done": [
+        "Delivered!"
+      ],
+      "error": [
+        "I took a wrong turn."
+      ],
+      "wake": [
+        "Did the post come?"
+      ],
+      "nap": [
+        "This’ll be a short stop."
+      ],
+      "bye": [
+        "Catch you on the way back."
+      ],
+      "grab": [
+        "Need a lift?"
+      ],
+      "shake": [
+        "Mind the letters!"
+      ],
+      "fling": [
+        "Express delivery!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Which way was I going?"
+      ],
+      "tap": [
+        "Hi, speedy!"
+      ],
+      "doubleTap": [
+        "You got my note!"
+      ],
+      "tickle": [
+        "Hee! My ears!"
+      ],
+      "angry": [
+        "That’s enough, thanks."
+      ],
+      "eat": [
+        "An apple for the road."
+      ],
+      "dance": [
+        "A little tailwind helps."
+      ]
+    },
     "moves": {
       "dance": "dance",
       "eat": "eat",
-      "special": "special"
+      "special": "special",
+      "grab": "grab",
+      "shake": "shake",
+      "thrown": "thrown",
+      "impact": "impact",
+      "dizzy": "dizzy",
+      "doubleTap": "doubleTap",
+      "look": "look"
     },
+    "looks": [
+      {
+        "id": "snowcap",
+        "name": "Snowcap",
+        "palette": {
+          "#FF7639": "#99CDE5",
+          "#CB4138": "#688AC2",
+          "#FFBA5B": "#C1E7F0",
+          "#FFE891": "#D8FFFF",
+          "#FFF5D4": "#FFFAF1",
+          "#FFCA8D": "#B5D6F2",
+          "#793D50": "#484977",
+          "#DF6856": "#CF8288",
+          "#6462BD": "#ED6952",
+          "#353872": "#A13754",
+          "#A9B4FF": "#FFD086",
+          "#BA6545": "#735070",
+          "#FFAE3E": "#E5A751",
+          "#F9733F": "#A4BED2",
+          "#442739": "#312C48",
+          "#40273C": "#362944",
+          "#332031": "#292339",
+          "#844338": "#5B667D",
+          "#F1733B": "#91B4CE",
+          "#6D393B": "#67434F",
+          "#5B5AAE": "#DE5F52",
+          "#5B3237": "#47435A",
+          "#AD5438": "#70889F",
+          "#FFF1D4": "#F3FAF2",
+          "#FFEFCE": "#FAEDD2",
+          "#A65133": "#69859A",
+          "#F56B39": "#8FC0DE",
+          "#332643": "#48253D",
+          "#C15740": "#6F6791",
+          "#E8683B": "#97AEC5",
+          "#FFECC6": "#F0F3F1",
+          "#D66539": "#84ABC2",
+          "#934844": "#895862",
+          "#FFE9BC": "#F3F6F1",
+          "#D36336": "#81A9BF",
+          "#5E3734": "#422F45",
+          "#4E2C41": "#3B3151",
+          "#FE7642": "#ACBCCC",
+          "#FF8440": "#A1D2E7",
+          "#FFD08E": "#BCDEF5",
+          "#7A3E2F": "#516174",
+          "#E06D3A": "#9A9695",
+          "#9B563F": "#634562",
+          "#EA6139": "#85B2D7",
+          "#7D3B4E": "#56446D",
+          "#FFC296": "#D6E8EC",
+          "#FFAC54": "#B9E2EE",
+          "#FFB855": "#C8DAD0",
+          "#5D3246": "#3F395D",
+          "#4D2F3A": "#3F2A42",
+          "#FFD39B": "#C4DDF2",
+          "#C8483B": "#6A7EB2",
+          "#FFDBA9": "#D3E4F2",
+          "#C95F42": "#7998B9",
+          "#6B374B": "#44416A",
+          "#D54C38": "#7297C9",
+          "#552F3D": "#513447",
+          "#9BA4F2": "#FBBB7C"
+        }
+      },
+      {
+        "id": "blackberry",
+        "name": "Blackberry",
+        "palette": {
+          "#FF7639": "#71557D",
+          "#CB4138": "#483553",
+          "#FFBA5B": "#B89AB1",
+          "#FFE891": "#F2C2BE",
+          "#FFF5D4": "#FFEACD",
+          "#FFCA8D": "#E3AD90",
+          "#793D50": "#4A3046",
+          "#DF6856": "#DE907B",
+          "#6462BD": "#2FAA99",
+          "#353872": "#176173",
+          "#A9B4FF": "#A7EED8",
+          "#BA6545": "#885058",
+          "#FFAE3E": "#FFCA50",
+          "#F9733F": "#87617D",
+          "#442739": "#312235",
+          "#40273C": "#37243A",
+          "#332031": "#291E2F",
+          "#844338": "#4B3653",
+          "#F1733B": "#765476",
+          "#6D393B": "#6D494A",
+          "#5B5AAE": "#2A9B91",
+          "#5B3237": "#3F2B45",
+          "#AD5438": "#584061",
+          "#FFF1D4": "#F1EBE5",
+          "#FFEFCE": "#FFF4D2",
+          "#A65133": "#513D5B",
+          "#F56B39": "#694F75",
+          "#332643": "#2D2E43",
+          "#C15740": "#6E4556",
+          "#E8683B": "#774E72",
+          "#FFECC6": "#F9DEC1",
+          "#D66539": "#644B6F",
+          "#934844": "#92605A",
+          "#FFE9BC": "#F1DAC7",
+          "#D36336": "#61496C",
+          "#5E3734": "#4A2F3C",
+          "#4E2C41": "#3C273D",
+          "#FE7642": "#8C5C79",
+          "#FF8440": "#7F6387",
+          "#FFD08E": "#E6B199",
+          "#7A3E2F": "#41314B",
+          "#E06D3A": "#917152",
+          "#9B563F": "#73454F",
+          "#EA6139": "#61486C",
+          "#7D3B4E": "#583046",
+          "#FFC296": "#C6AEAD",
+          "#FFAC54": "#AA8CA7",
+          "#FFB855": "#C6A49E",
+          "#5D3246": "#402A40",
+          "#4D2F3A": "#432A3E",
+          "#FFD39B": "#E9B99C",
+          "#C8483B": "#553A54",
+          "#FFDBA9": "#EEC5A8",
+          "#C95F42": "#614667",
+          "#6B374B": "#452D43",
+          "#D54C38": "#503B5B",
+          "#552F3D": "#543745",
+          "#9BA4F2": "#8FE0CB"
+        }
+      },
+      {
+        "id": "rose-tea",
+        "name": "Rose tea",
+        "palette": {
+          "#FF7639": "#F990A0",
+          "#CB4138": "#C45578",
+          "#FFBA5B": "#FFBEAE",
+          "#FFE891": "#FFDDC2",
+          "#FFF5D4": "#FFF1DE",
+          "#FFCA8D": "#F9B893",
+          "#793D50": "#73375C",
+          "#DF6856": "#F37977",
+          "#6462BD": "#5491A1",
+          "#353872": "#274865",
+          "#A9B4FF": "#98E2DC",
+          "#BA6545": "#B15063",
+          "#FFAE3E": "#FDC346",
+          "#F9733F": "#F88B98",
+          "#442739": "#42253D",
+          "#40273C": "#3F253E",
+          "#332031": "#311F33",
+          "#844338": "#824D61",
+          "#F1733B": "#EB8394",
+          "#6D393B": "#753F48",
+          "#5B5AAE": "#4B8295",
+          "#5B3237": "#5A374C",
+          "#AD5438": "#A96476",
+          "#FFF1D4": "#FFF2E4",
+          "#FFEFCE": "#FFF3D0",
+          "#A65133": "#A36070",
+          "#F56B39": "#EE8498",
+          "#332643": "#302940",
+          "#C15740": "#B9526B",
+          "#E8683B": "#E47D8E",
+          "#FFECC6": "#FEE6CF",
+          "#D66539": "#D17A8B",
+          "#934844": "#9F5358",
+          "#FFE9BC": "#FFE7D4",
+          "#D36336": "#CE7888",
+          "#5E3734": "#5B2F40",
+          "#4E2C41": "#4C2A46",
+          "#FE7642": "#F98B95",
+          "#FF8440": "#FA99A3",
+          "#FFD08E": "#FABF9C",
+          "#7A3E2F": "#774959",
+          "#E06D3A": "#DB8164",
+          "#9B563F": "#944557",
+          "#EA6139": "#E47890",
+          "#7D3B4E": "#783657",
+          "#FFC296": "#FDCAC5",
+          "#FFAC54": "#FEB5AB",
+          "#FFB855": "#FFBF99",
+          "#5D3246": "#592E4D",
+          "#4D2F3A": "#4B2A40",
+          "#FFD39B": "#FAC3A2",
+          "#C8483B": "#C05474",
+          "#FFDBA9": "#FBCFB1",
+          "#C95F42": "#C36C85",
+          "#6B374B": "#663355",
+          "#D54C38": "#CF6180",
+          "#552F3D": "#593344",
+          "#9BA4F2": "#8AD2D0"
+        }
+      }
+    ],
     "motion": {
-      "bob": 0,
-      "breathe": 0,
-      "tilt": 0.15,
+      "bob": 0.68,
+      "breathe": 0.58,
+      "tilt": 0.16,
       "squash": 0.13,
+      "shadow": 0.26,
       "spin": false,
-      "shadow": 0.18,
       "size": 1
     },
-    "lines": {
-      "hello": [
-        "Did I beat the rain?"
+    "events": {
+      "attention": [
+        {
+          "frame": 3,
+          "fx": "stars",
+          "count": 3
+        }
       ],
-      "name": [
-        "Tavi. I run the mail route for Domi."
-      ],
-      "work": [
-        "Where did I put that stamp?"
-      ],
-      "waiting": [
-        "Letter from {chat}. Sign here?"
-      ],
-      "done": [
-        "Delivered! Still dry."
-      ],
-      "error": [
-        "Oh, the envelope tore."
-      ],
-      "wake": [
-        "Was that thunder?"
-      ],
-      "nap": [
-        "Wake me before the next pickup."
-      ],
-      "bye": [
-        "See you on my next round."
-      ],
-      "eat": [
-        "Mind if I take one for the road?"
-      ],
-      "dance": [
-        "Left paw, right paw, mind the tail."
+      "doubleTap": [
+        {
+          "frame": 2,
+          "fx": "hearts",
+          "count": 2
+        }
       ]
     },
     "version": 1
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "look",
+        "ms": 1565,
+        "weight": 1
+      }
+    ]
   }
 }

@@ -2,10 +2,20 @@
   "$schema": "../../schema/store.schema.json",
   "id": "domi-tavi",
   "name": "Tavi",
-  "version": "1.0.0",
-  "authors": [{"name": "reverssio", "github": "reverssio"}],
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "reverssio",
+      "github": "reverssio"
+    }
+  ],
   "license": "CC-BY-4.0",
-  "description": "Tavi races the rain to get your letters home dry. This storm-kite fox can stamp a letter with one paw and juggle three more. Try Tailwind and watch what the wind folds up.",
+  "description": "Tavi is a storm-kite fox with a satchel full of letters. A tailwind helps on the long routes. Watch what happens when a gust catches the mail.",
   "emoji": "🦊",
-  "tags": ["fox", "kite", "courier"]
+  "tags": [
+    "fox",
+    "kite",
+    "courier"
+  ],
+  "animated_preview": true
 }

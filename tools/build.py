@@ -12,6 +12,7 @@ import sys
 import zipfile
 import zlib
 
+import filmstrip
 import rgba
 from rgba import check
 
@@ -20,6 +21,7 @@ REPOSITORY = "reverssio/domi-hero-pets"
 STATES = "idle thinking working juggling sweeping notification attention error sleeping waking".split()
 REACTIONS = "tapLeft tapRight tickle annoyed drag".split()
 MOVES = "dance eat special".split()
+OPTIONAL_MOVES = "grab shake thrown impact dizzy doubleTap love happy surprised angry wave hop spin yawn look".split()
 LINES = "hello name work waiting done error wake nap bye".split()
 MIB = 1024**2
 
@@ -50,8 +52,9 @@ def metadata(pet):
           "use up to 8 short tags")
     if "emoji" in data:
         check(text(data["emoji"], 8), "invalid emoji")
+    check(type(data.get("animated_preview", False)) is bool, "animated_preview must be boolean")
     check(set(data) <= {"$schema", "id", "name", "license", "version", "authors", "description",
-                        "emoji", "tags", "source"}, "unexpected store.json field")
+                        "emoji", "tags", "source", "animated_preview"}, "unexpected store.json field")
     source = f"https://github.com/{REPOSITORY}/tree/main/pets/{pid}"
     check(data.setdefault("source", source) == source, "incorrect source URL")
     data.pop("$schema", None)
@@ -68,6 +71,29 @@ def validate_bindings(p):
             check(isinstance(targets, list) and targets and set(targets) <= names, f"bad binding {key}")
     check(p["roam"]["anim"] in names and p["roam"]["faces"] in {"front", "left", "right"},
           "missing walk animation or direction")
+    for key, events in ext.get("events", {}).items():
+        check(key in names and isinstance(events, list), f"unknown clip in events: {key}")
+        for e in events:
+            i = e.get("frame", 0)
+            check(type(i) is int and 0 <= i < len(p["animations"][key]["frames"]), f"{key}: invalid event frame")
+            check(e.get("fx") in (None, "stars", "hearts", "sparkles", "z"), f"{key}: invalid effect")
+            check(e.get("haptic") in (None, "light", "strong"), f"{key}: invalid haptic")
+            check("say" not in e or text(e["say"], 80), f"{key}: invalid speech")
+    for idle in p.get("idlePool", {}).get("anims", []):
+        check(idle.get("anim") in names, "unknown idlePool clip")
+    skin_ids = set()
+    looks = ext.get("looks", [])
+    check(isinstance(looks, list) and len(looks) <= 8, "up to eight looks")
+    for skin in looks:
+        check(text(skin["name"], 24), "check look name")
+        if "palette" not in skin and "id" not in skin:
+            continue  # older numeric color filters
+        sid, paints = skin["id"], skin["palette"]
+        check(re.fullmatch(r"[a-z0-9-]{1,32}", sid) and sid not in skin_ids, "invalid or repeated skin id")
+        skin_ids.add(sid)
+        check(isinstance(paints, dict) and 1 <= len(paints) <= 64 and
+              all(re.fullmatch("#[a-fA-F0-9]{6}", c) for c in [*paints, *paints.values()]) and
+              len({c.lower() for c in paints}) == len(paints), "use 1 to 64 distinct #RRGGBB roles")
     special = ext["special"]
     check(special["anim"] in names and text(special["name"], 24), "missing special move")
     lines = ext["lines"]
@@ -123,6 +149,11 @@ def validate_pack(pet, store):
     check(preview.stat().st_size <= 400000, "preview exceeds 400 KB")
     (pw, ph), color = rgba.read(preview)
     check(max(pw, ph) <= 512 and any(color[3::4]), "preview is empty or exceeds 512px")
+    if store.get("animated_preview", False):
+        expected, _ = filmstrip.make(pet, p)
+        motion = pet / "motion.png"
+        check(motion.stat().st_size <= 400000 and rgba.read(motion) == rgba.read_bytes(expected, motion),
+              "motion.png is stale or corrupt, rebuild the pet")
     return p, count, files
 
 
@@ -154,13 +185,22 @@ def revision(path):
 
 
 def entry(store, p, count, preview, download):
-    return dict(store,
+    store = dict(store)
+    animated = store.pop("animated_preview", False)
+    item = dict(store,
                 pixel_art=p["pixelArt"], animations=len(p["animations"]), frames=count,
                 states=sorted(p["states"]), reactions=sorted(p["reactions"]),
                 preview=preview.relative_to(ROOT).as_posix(), preview_commit=revision(preview),
                 preview_sha256=sha256(preview.read_bytes()).hexdigest(),
                 zip=download.relative_to(ROOT).as_posix(), commit=revision(download),
                 sha256=sha256(download.read_bytes()).hexdigest(), size=download.stat().st_size)
+
+    if animated:
+        motion = preview.with_name("motion.png")
+        _, spec = filmstrip.make(motion.parent, p)
+        item["preview_motion"] = dict(path=motion.relative_to(ROOT).as_posix(),
+                                      commit=revision(motion), sha256=sha256(motion.read_bytes()).hexdigest(), **spec)
+    return item
 
 
 def publish(entries):
