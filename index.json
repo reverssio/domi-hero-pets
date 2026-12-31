@@ -99,6 +99,87 @@
       }
     },
     {
+      "id": "domi-camen",
+      "name": "Camén",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "reverssio",
+          "github": "reverssio"
+        }
+      ],
+      "license": "CC-BY-NC-4.0",
+      "description": "Camén would press his cheek into your hand and wait for a few strokes. Then came a tiny nip. That was his way of saying he was hungry.",
+      "emoji": "🐾",
+      "tags": [
+        "cat",
+        "tabby",
+        "companion"
+      ],
+      "source": "https://github.com/reverssio/domi-hero-pets/tree/main/pets/domi-camen",
+      "pixel_art": false,
+      "animations": 36,
+      "frames": 312,
+      "states": [
+        "attention",
+        "error",
+        "idle",
+        "juggling",
+        "notification",
+        "sleeping",
+        "sweeping",
+        "thinking",
+        "waking",
+        "working"
+      ],
+      "reactions": [
+        "annoyed",
+        "drag",
+        "tapLeft",
+        "tapRight",
+        "tickle"
+      ],
+      "preview": "pets/domi-camen/preview.png",
+      "preview_commit": "a9e0822391de4846f1fe4ee13d2f910f73c4ff1a",
+      "preview_sha256": "c5b7066a1e9d85e681e754daae42f3d55050dd98c919da8feb3d1043892556a8",
+      "zip": "dist/domi-camen.zip",
+      "commit": "a9e0822391de4846f1fe4ee13d2f910f73c4ff1a",
+      "sha256": "818c4e1de96ce7cd8c1c624da71cf6deb9f35e970ef705289358baace9124b64",
+      "size": 1925554,
+      "preview_motion": {
+        "path": "pets/domi-camen/motion.png",
+        "commit": "a9e0822391de4846f1fe4ee13d2f910f73c4ff1a",
+        "sha256": "9cb435df34c095d36cb85247c54ba393feafa3d1c2098f05acff2a9348171da4",
+        "width": 128,
+        "height": 128,
+        "columns": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          1,
+          3,
+          4,
+          3,
+          0,
+          5,
+          1
+        ],
+        "durations": [
+          550,
+          265,
+          460,
+          240,
+          95,
+          150,
+          90,
+          210,
+          520,
+          340
+        ]
+      }
+    },
+    {
       "id": "domi-nori",
       "name": "Nori",
       "version": "2.0.0",

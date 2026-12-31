@@ -22,6 +22,7 @@ Recent Domi builds can play the idle loop in the store and offer four paint sche
 | Preview | Companion | Description | Version |
 |---|---|---|---|
 | <img src="pets/domi-burr/preview.png" width="64" alt=""> | [Burr](dist/domi-burr.zip) | Burr grows a garden on his shoulders. He fusses over each new shoot. Bramble Bank brings up a tangle of roots to shelter his seedlings. | 2.0.0 |
+| <img src="pets/domi-camen/preview.png" width="64" alt=""> | [Camén](dist/domi-camen.zip) | Camén would press his cheek into your hand and wait for a few strokes. Then came a tiny nip. That was his way of saying he was hungry. | 1.0.0 |
 | <img src="pets/domi-nori/preview.png" width="64" alt=""> | [Nori](dist/domi-nori.zip) | Nori mends tide glass and listens for messages through a shell. In Sea Stitch she lifts a cracked drop into a bubble and seals it. | 2.0.0 |
 | <img src="pets/domi-ochre/preview.png" width="64" alt=""> | [Ochre](dist/domi-ochre.zip) | Ochre maps the paths other birds fly over. After a hard landing, the compass spins. Sky Atlas draws a route between the stars. | 2.0.0 |
 | <img src="pets/domi-rivet/preview.png" width="64" alt=""> | [Rivet](dist/domi-rivet.zip) | Rivet keeps time on the little clock in his shell. With Borrowed Second he can hold the rain in midair, just long enough to slip beneath a leaf. | 2.0.0 |
