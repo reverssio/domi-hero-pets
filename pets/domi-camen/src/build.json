@@ -1,0 +1,1550 @@
+{
+  "scale": 1,
+  "pixel_art": false,
+  "anchor": {
+    "x": 64,
+    "baseline": 116
+  },
+  "contentBox": {
+    "x": 19,
+    "y": 11,
+    "w": 90,
+    "h": 105
+  },
+  "roam": {
+    "anim": "walk",
+    "faces": "left"
+  },
+  "antigem": {
+    "emoji": "🐾",
+    "tag": "Short-tailed tabby",
+    "treat": "🐟",
+    "about": "Camén liked to eat. He liked getting close even more. If you felt a little nip after the head rubs, it was time to fill his bowl.",
+    "special": {
+      "name": "A little nip",
+      "anim": "special",
+      "emoji": "🐾"
+    },
+    "lines": {
+      "hello": [
+        "Can I sit here?"
+      ],
+      "name": [
+        "Camén. Right here."
+      ],
+      "tap": [
+        "Right there."
+      ],
+      "doubleTap": [
+        "Again!"
+      ],
+      "tickle": [
+        "That’s my ticklish spot!"
+      ],
+      "angry": [
+        "A little space, please."
+      ],
+      "work": [
+        "I’ll stay with you."
+      ],
+      "waiting": [
+        "Over here. {chat} needs you."
+      ],
+      "done": [
+        "We did it!"
+      ],
+      "error": [
+        "Oh. Let’s try again."
+      ],
+      "wake": [
+        "Is it breakfast time?"
+      ],
+      "nap": [
+        "I’ll sleep here."
+      ],
+      "bye": [
+        "See you after my nap."
+      ],
+      "grab": [
+        "Up we go!"
+      ],
+      "fling": [
+        "Whee!"
+      ],
+      "shake": [
+        "Easy!"
+      ],
+      "ouch": [
+        "Oof!"
+      ],
+      "dizzy": [
+        "Which way is up?"
+      ],
+      "dance": [
+        "One paw, then the other."
+      ],
+      "eat": [
+        "Mmm. My favorite."
+      ]
+    },
+    "motion": {
+      "bob": 0.34,
+      "breathe": 0.48,
+      "tilt": 0.12,
+      "squash": 0.12,
+      "shadow": 0.22,
+      "spin": false,
+      "size": 1
+    },
+    "events": {
+      "special": [
+        {
+          "frame": 53,
+          "say": "Prrrr…",
+          "fx": "hearts",
+          "count": 2
+        }
+      ],
+      "attention": [
+        {
+          "frame": 3,
+          "fx": "stars",
+          "count": 2
+        }
+      ]
+    },
+    "moves": {
+      "wave": "headBump",
+      "happy": "slowBlink",
+      "love": "headBump",
+      "surprised": "grab",
+      "angry": "annoyed",
+      "look": [
+        "look",
+        "knead",
+        "headBump",
+        "tailTalk",
+        "slowBlink",
+        "beg",
+        "groom",
+        "stretch",
+        "loaf",
+        "turnAway"
+      ]
+    },
+    "looks": [
+      {
+        "id": "sunbeam",
+        "name": "Sunbeam",
+        "palette": {
+          "#817E75": "#A27A52",
+          "#595850": "#6C5241",
+          "#454641": "#534039",
+          "#76746B": "#885F45",
+          "#948879": "#B48257",
+          "#B4A38E": "#C6A77D",
+          "#605E56": "#805B43",
+          "#8B867C": "#A8835A",
+          "#615D56": "#825D45",
+          "#474642": "#55473D",
+          "#5E5D55": "#76553C",
+          "#858379": "#9D7248",
+          "#888279": "#A87D59",
+          "#474540": "#5F4838",
+          "#706D62": "#836446",
+          "#514E49": "#614936",
+          "#62584A": "#784F32",
+          "#55534D": "#6E4E39",
+          "#E2DFD7": "#E6DED1",
+          "#888073": "#A27450",
+          "#847E72": "#97714B",
+          "#7C786E": "#916649",
+          "#E4E1D9": "#E7DDD1",
+          "#827C71": "#9A6D4C",
+          "#32312F": "#383029",
+          "#DFDCD4": "#E6DCD1",
+          "#867E72": "#A07A58",
+          "#837D72": "#9E7952",
+          "#898174": "#A07E59",
+          "#817A6F": "#9B7753",
+          "#E8E4DC": "#EEE4D5",
+          "#7A776D": "#96714D",
+          "#E6E3DB": "#ECE2D4",
+          "#8E8476": "#AB7B53",
+          "#DCD9D2": "#DFD8CE",
+          "#7E7A70": "#966B44",
+          "#978A79": "#A68D6B",
+          "#7E7970": "#9C7453",
+          "#383836": "#3C3733",
+          "#8B8375": "#A58059",
+          "#6C6A62": "#886445",
+          "#DEDBD3": "#E2DAD0",
+          "#585651": "#655543"
+        }
+      },
+      {
+        "id": "rain",
+        "name": "Rain",
+        "palette": {
+          "#817E75": "#748891",
+          "#595850": "#434F5C",
+          "#454641": "#353E4D",
+          "#76746B": "#667B89",
+          "#948879": "#7B919C",
+          "#B4A38E": "#9EB2B7",
+          "#605E56": "#505C68",
+          "#8B867C": "#7D929B",
+          "#615D56": "#455B6C",
+          "#474642": "#343F4D",
+          "#5E5D55": "#465970",
+          "#858379": "#728996",
+          "#888279": "#71899E",
+          "#474540": "#394356",
+          "#706D62": "#5B7383",
+          "#514E49": "#3D4D60",
+          "#62584A": "#536070",
+          "#55534D": "#455768",
+          "#E2DFD7": "#DEE1DD",
+          "#888073": "#738894",
+          "#847E72": "#758389",
+          "#7C786E": "#6A7F8D",
+          "#E4E1D9": "#E0E2DF",
+          "#827C71": "#6E8491",
+          "#32312F": "#2D3337",
+          "#DFDCD4": "#DCDCD8",
+          "#867E72": "#748390",
+          "#837D72": "#758892",
+          "#898174": "#7D8A8D",
+          "#817A6F": "#768285",
+          "#E8E4DC": "#E5E7E2",
+          "#7A776D": "#6A808B",
+          "#E6E3DB": "#E3E5E0",
+          "#8E8476": "#778D98",
+          "#DCD9D2": "#D8D9D6",
+          "#7E7A70": "#6C818E",
+          "#978A79": "#86969A",
+          "#7E7970": "#687F93",
+          "#383836": "#343639",
+          "#8B8375": "#818B8C",
+          "#6C6A62": "#586C7D",
+          "#DEDBD3": "#D9D9D6",
+          "#585651": "#535A5C"
+        }
+      },
+      {
+        "id": "twilight",
+        "name": "Twilight",
+        "palette": {
+          "#817E75": "#887989",
+          "#595850": "#5D4D5C",
+          "#454641": "#453846",
+          "#76746B": "#766575",
+          "#948879": "#968290",
+          "#B4A38E": "#B7A1AA",
+          "#605E56": "#625367",
+          "#8B867C": "#8F7E8A",
+          "#615D56": "#67536A",
+          "#474642": "#4B3F4B",
+          "#5E5D55": "#605064",
+          "#858379": "#87758A",
+          "#888279": "#90798C",
+          "#474540": "#483C4B",
+          "#706D62": "#755D71",
+          "#514E49": "#544451",
+          "#62584A": "#665068",
+          "#55534D": "#5E4C5A",
+          "#E2DFD7": "#E3DCDA",
+          "#888073": "#897685",
+          "#847E72": "#857380",
+          "#7C786E": "#7C6B7A",
+          "#E4E1D9": "#E4DEDB",
+          "#827C71": "#837180",
+          "#32312F": "#332F33",
+          "#DFDCD4": "#E0DAD8",
+          "#867E72": "#8D7681",
+          "#837D72": "#877583",
+          "#898174": "#8C7A80",
+          "#817A6F": "#86767F",
+          "#E8E4DC": "#E9E3DF",
+          "#7A776D": "#806E7F",
+          "#E6E3DB": "#E7E2DF",
+          "#8E8476": "#907C8B",
+          "#DCD9D2": "#DDD7D3",
+          "#7E7A70": "#806E83",
+          "#978A79": "#9A888F",
+          "#7E7970": "#867082",
+          "#383836": "#393639",
+          "#8B8375": "#917F85",
+          "#6C6A62": "#706073",
+          "#DEDBD3": "#DFD9D6",
+          "#585651": "#5B5459"
+        }
+      }
+    ]
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "frames/idle/00.png",
+        "frames/idle/01.png",
+        "frames/idle/02.png",
+        "frames/idle/03.png",
+        "frames/idle/04.png",
+        "frames/idle/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        3,
+        0,
+        5,
+        1
+      ],
+      "ms": [
+        550,
+        265,
+        460,
+        240,
+        95,
+        150,
+        90,
+        210,
+        520,
+        340
+      ],
+      "loop": true
+    },
+    "special": {
+      "frames": [
+        "frames/special/00.png",
+        "frames/special/01.png",
+        "frames/special/02.png",
+        "frames/special/03.png",
+        "frames/special/04.png",
+        "frames/special/05.png",
+        "frames/special/06.png",
+        "frames/special/07.png",
+        "frames/special/08.png",
+        "frames/special/09.png",
+        "frames/special/10.png",
+        "frames/special/11.png",
+        "frames/special/12.png",
+        "frames/special/13.png",
+        "frames/special/14.png",
+        "frames/special/15.png",
+        "frames/special/16.png",
+        "frames/special/17.png",
+        "frames/special/18.png",
+        "frames/special/19.png",
+        "frames/special/20.png",
+        "frames/special/21.png",
+        "frames/special/22.png",
+        "frames/special/23.png",
+        "frames/special/24.png",
+        "frames/special/25.png",
+        "frames/special/26.png",
+        "frames/special/27.png",
+        "frames/special/28.png",
+        "frames/special/29.png",
+        "frames/special/30.png",
+        "frames/special/31.png",
+        "frames/special/32.png",
+        "frames/special/33.png",
+        "frames/special/34.png",
+        "frames/special/35.png",
+        "frames/special/36.png",
+        "frames/special/37.png",
+        "frames/special/38.png",
+        "frames/special/39.png",
+        "frames/special/40.png",
+        "frames/special/41.png",
+        "frames/special/42.png",
+        "frames/special/43.png",
+        "frames/special/44.png",
+        "frames/special/45.png",
+        "frames/special/46.png",
+        "frames/special/47.png",
+        "frames/special/48.png",
+        "frames/special/49.png",
+        "frames/special/50.png",
+        "frames/special/51.png",
+        "frames/special/52.png",
+        "frames/special/53.png",
+        "frames/special/54.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        360,
+        160,
+        180,
+        210,
+        240,
+        240,
+        340,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        190,
+        140,
+        115,
+        190,
+        150,
+        240,
+        400,
+        380,
+        360,
+        190,
+        180,
+        140,
+        210,
+        125,
+        140,
+        210,
+        140,
+        210,
+        125,
+        140,
+        210,
+        140,
+        210,
+        125,
+        140,
+        210,
+        290,
+        200,
+        210,
+        240,
+        680,
+        430
+      ],
+      "loop": false
+    },
+    "look": {
+      "frames": [
+        "frames/look/00.png",
+        "frames/look/01.png",
+        "frames/look/02.png",
+        "frames/look/03.png",
+        "frames/look/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        230,
+        230,
+        230,
+        230,
+        230,
+        230,
+        230,
+        230
+      ],
+      "loop": true
+    },
+    "slowBlink": {
+      "frames": [
+        "frames/slowBlink/00.png",
+        "frames/slowBlink/01.png",
+        "frames/slowBlink/02.png",
+        "frames/slowBlink/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "ms": [
+        330,
+        160,
+        155,
+        760,
+        135,
+        200,
+        300
+      ],
+      "loop": false
+    },
+    "knead": {
+      "frames": [
+        "frames/knead/00.png",
+        "frames/knead/01.png",
+        "frames/knead/02.png",
+        "frames/knead/03.png",
+        "frames/knead/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "tailTalk": {
+      "frames": [
+        "frames/tailTalk/00.png",
+        "frames/tailTalk/01.png",
+        "frames/tailTalk/02.png",
+        "frames/tailTalk/03.png",
+        "frames/tailTalk/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160
+      ],
+      "loop": true
+    },
+    "headBump": {
+      "frames": [
+        "frames/headBump/00.png",
+        "frames/headBump/01.png",
+        "frames/headBump/02.png",
+        "frames/headBump/03.png",
+        "frames/headBump/04.png",
+        "frames/headBump/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        190,
+        125,
+        165,
+        430,
+        175,
+        155,
+        220
+      ],
+      "loop": false
+    },
+    "beg": {
+      "frames": [
+        "frames/beg/00.png",
+        "frames/beg/01.png",
+        "frames/beg/02.png",
+        "frames/beg/03.png",
+        "frames/beg/04.png",
+        "frames/beg/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        180,
+        180,
+        230,
+        480,
+        200,
+        180,
+        220
+      ],
+      "loop": false
+    },
+    "nip": {
+      "frames": [
+        "frames/nip/00.png",
+        "frames/nip/01.png",
+        "frames/nip/02.png",
+        "frames/nip/03.png",
+        "frames/nip/04.png",
+        "frames/nip/05.png",
+        "frames/nip/06.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ms": [
+        150,
+        150,
+        150,
+        115,
+        190,
+        185,
+        190
+      ],
+      "loop": false
+    },
+    "groom": {
+      "frames": [
+        "frames/groom/00.png",
+        "frames/groom/01.png",
+        "frames/groom/02.png",
+        "frames/groom/03.png",
+        "frames/groom/04.png",
+        "frames/groom/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        190,
+        140,
+        130,
+        260,
+        140,
+        150,
+        160
+      ],
+      "loop": true
+    },
+    "stretch": {
+      "frames": [
+        "frames/stretch/00.png",
+        "frames/stretch/01.png",
+        "frames/stretch/02.png",
+        "frames/stretch/03.png",
+        "frames/stretch/04.png",
+        "frames/stretch/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        220,
+        190,
+        270,
+        460,
+        260,
+        170,
+        230
+      ],
+      "loop": false
+    },
+    "loaf": {
+      "frames": [
+        "frames/loaf/00.png",
+        "frames/loaf/01.png",
+        "frames/loaf/02.png",
+        "frames/loaf/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        2
+      ],
+      "ms": [
+        640,
+        740,
+        235,
+        400,
+        185
+      ],
+      "loop": false
+    },
+    "sleeping": {
+      "frames": [
+        "frames/sleeping/00.png",
+        "frames/sleeping/01.png",
+        "frames/sleeping/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "ms": [
+        620,
+        520,
+        700,
+        630
+      ],
+      "loop": true
+    },
+    "waking": {
+      "frames": [
+        "frames/waking/00.png",
+        "frames/waking/01.png",
+        "frames/waking/02.png",
+        "frames/waking/03.png",
+        "frames/waking/04.png",
+        "frames/waking/05.png",
+        "frames/waking/06.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ms": [
+        280,
+        200,
+        430,
+        240,
+        200,
+        200,
+        250
+      ],
+      "loop": false
+    },
+    "turnAway": {
+      "frames": [
+        "frames/turnAway/00.png",
+        "frames/turnAway/01.png"
+      ],
+      "order": [
+        0,
+        1,
+        0
+      ],
+      "ms": [
+        820,
+        850,
+        430
+      ],
+      "loop": false
+    },
+    "walk": {
+      "frames": [
+        "frames/walk/00.png",
+        "frames/walk/01.png",
+        "frames/walk/02.png",
+        "frames/walk/03.png",
+        "frames/walk/04.png",
+        "frames/walk/05.png",
+        "frames/walk/06.png",
+        "frames/walk/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "loop": true
+    },
+    "working": {
+      "frames": [
+        "frames/working/00.png",
+        "frames/working/01.png",
+        "frames/working/02.png",
+        "frames/working/03.png",
+        "frames/working/04.png",
+        "frames/working/05.png",
+        "frames/working/06.png",
+        "frames/working/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135
+      ],
+      "loop": true
+    },
+    "thinking": {
+      "frames": [
+        "frames/thinking/00.png",
+        "frames/thinking/01.png",
+        "frames/thinking/02.png",
+        "frames/thinking/03.png",
+        "frames/thinking/04.png",
+        "frames/thinking/05.png",
+        "frames/thinking/06.png",
+        "frames/thinking/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195
+      ],
+      "loop": true
+    },
+    "juggling": {
+      "frames": [
+        "frames/juggling/00.png",
+        "frames/juggling/01.png",
+        "frames/juggling/02.png",
+        "frames/juggling/03.png",
+        "frames/juggling/04.png",
+        "frames/juggling/05.png",
+        "frames/juggling/06.png",
+        "frames/juggling/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135
+      ],
+      "loop": true
+    },
+    "sweeping": {
+      "frames": [
+        "frames/sweeping/00.png",
+        "frames/sweeping/01.png",
+        "frames/sweeping/02.png",
+        "frames/sweeping/03.png",
+        "frames/sweeping/04.png",
+        "frames/sweeping/05.png",
+        "frames/sweeping/06.png",
+        "frames/sweeping/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135,
+        135
+      ],
+      "loop": true
+    },
+    "notification": {
+      "frames": [
+        "frames/notification/00.png",
+        "frames/notification/01.png",
+        "frames/notification/02.png",
+        "frames/notification/03.png",
+        "frames/notification/04.png",
+        "frames/notification/05.png",
+        "frames/notification/06.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ms": [
+        340,
+        150,
+        190,
+        130,
+        200,
+        175,
+        180
+      ],
+      "loop": true
+    },
+    "attention": {
+      "frames": [
+        "frames/attention/00.png",
+        "frames/attention/01.png",
+        "frames/attention/02.png",
+        "frames/attention/03.png",
+        "frames/attention/04.png",
+        "frames/attention/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        190,
+        160,
+        230,
+        520,
+        260,
+        230,
+        610
+      ],
+      "loop": false
+    },
+    "error": {
+      "frames": [
+        "frames/error/00.png",
+        "frames/error/01.png",
+        "frames/error/02.png",
+        "frames/error/03.png",
+        "frames/error/04.png",
+        "frames/error/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ms": [
+        200,
+        220,
+        210,
+        1200,
+        330,
+        440
+      ],
+      "loop": false
+    },
+    "tapLeft": {
+      "frames": [
+        "frames/tapLeft/00.png",
+        "frames/tapLeft/01.png",
+        "frames/tapLeft/02.png",
+        "frames/tapLeft/03.png",
+        "frames/tapLeft/04.png",
+        "frames/tapLeft/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        160,
+        115,
+        145,
+        470,
+        220,
+        170,
+        170
+      ],
+      "loop": false
+    },
+    "tapRight": {
+      "frames": [
+        "frames/tapRight/00.png",
+        "frames/tapRight/01.png",
+        "frames/tapRight/02.png",
+        "frames/tapRight/03.png",
+        "frames/tapRight/04.png",
+        "frames/tapRight/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        160,
+        115,
+        145,
+        470,
+        220,
+        170,
+        170
+      ],
+      "loop": false
+    },
+    "tickle": {
+      "frames": [
+        "frames/tickle/00.png",
+        "frames/tickle/01.png",
+        "frames/tickle/02.png",
+        "frames/tickle/03.png",
+        "frames/tickle/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3,
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "loop": false
+    },
+    "doubleTap": {
+      "frames": [
+        "frames/doubleTap/00.png",
+        "frames/doubleTap/01.png",
+        "frames/doubleTap/02.png",
+        "frames/doubleTap/03.png",
+        "frames/doubleTap/04.png",
+        "frames/doubleTap/05.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "ms": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "loop": false
+    },
+    "annoyed": {
+      "frames": [
+        "frames/annoyed/00.png",
+        "frames/annoyed/01.png",
+        "frames/annoyed/02.png",
+        "frames/annoyed/03.png",
+        "frames/annoyed/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        2
+      ],
+      "ms": [
+        170,
+        175,
+        220,
+        1000,
+        435,
+        400
+      ],
+      "loop": false
+    },
+    "grab": {
+      "frames": [
+        "frames/grab/00.png",
+        "frames/grab/01.png",
+        "frames/grab/02.png",
+        "frames/grab/03.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ms": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": false
+    },
+    "drag": {
+      "frames": [
+        "frames/drag/00.png",
+        "frames/drag/01.png",
+        "frames/drag/02.png",
+        "frames/drag/03.png",
+        "frames/drag/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "loop": true
+    },
+    "shake": {
+      "frames": [
+        "frames/shake/00.png",
+        "frames/shake/01.png",
+        "frames/shake/02.png"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ms": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "loop": true
+    },
+    "thrown": {
+      "frames": [
+        "frames/thrown/00.png",
+        "frames/thrown/01.png",
+        "frames/thrown/02.png",
+        "frames/thrown/03.png",
+        "frames/thrown/04.png",
+        "frames/thrown/05.png",
+        "frames/thrown/06.png",
+        "frames/thrown/07.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ms": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "loop": true
+    },
+    "impact": {
+      "frames": [
+        "frames/impact/00.png",
+        "frames/impact/01.png",
+        "frames/impact/02.png",
+        "frames/impact/03.png",
+        "frames/impact/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "ms": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "loop": false
+    },
+    "dizzy": {
+      "frames": [
+        "frames/dizzy/00.png",
+        "frames/dizzy/01.png",
+        "frames/dizzy/02.png",
+        "frames/dizzy/03.png",
+        "frames/dizzy/04.png",
+        "frames/dizzy/05.png",
+        "frames/dizzy/06.png",
+        "frames/dizzy/07.png",
+        "frames/dizzy/08.png",
+        "frames/dizzy/09.png",
+        "frames/dizzy/10.png",
+        "frames/dizzy/11.png",
+        "frames/dizzy/12.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ms": [
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175,
+        175
+      ],
+      "loop": false
+    },
+    "dance": {
+      "frames": [
+        "frames/dance/00.png",
+        "frames/dance/01.png",
+        "frames/dance/02.png",
+        "frames/dance/03.png",
+        "frames/dance/04.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "ms": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true
+    },
+    "eat": {
+      "frames": [
+        "frames/eat/00.png",
+        "frames/eat/01.png",
+        "frames/eat/02.png",
+        "frames/eat/03.png",
+        "frames/eat/04.png",
+        "frames/eat/05.png",
+        "frames/eat/06.png",
+        "frames/eat/07.png",
+        "frames/eat/08.png"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ms": [
+        345,
+        220,
+        140,
+        170,
+        145,
+        180,
+        150,
+        320,
+        430
+      ],
+      "loop": false
+    }
+  },
+  "idlePool": {
+    "anims": [
+      {
+        "anim": "knead",
+        "ms": 1160,
+        "weight": 1
+      },
+      {
+        "anim": "headBump",
+        "ms": 1460,
+        "weight": 1
+      },
+      {
+        "anim": "tailTalk",
+        "ms": 1280,
+        "weight": 1
+      },
+      {
+        "anim": "slowBlink",
+        "ms": 2040,
+        "weight": 1
+      },
+      {
+        "anim": "beg",
+        "ms": 1670,
+        "weight": 1
+      },
+      {
+        "anim": "groom",
+        "ms": 1170,
+        "weight": 1
+      },
+      {
+        "anim": "stretch",
+        "ms": 1800,
+        "weight": 1
+      },
+      {
+        "anim": "loaf",
+        "ms": 2200,
+        "weight": 1
+      },
+      {
+        "anim": "turnAway",
+        "ms": 2100,
+        "weight": 1
+      }
+    ]
+  }
+}

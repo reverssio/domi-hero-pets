@@ -1,0 +1,20 @@
+{
+  "emoji":"🐾","tag":"Short-tailed tabby","treat":"🐟",
+  "about":"Camén liked to eat. He liked getting close even more. If you felt a little nip after the head rubs, it was time to fill his bowl.",
+  "special":{"name":"A little nip","anim":"special","emoji":"🐾"},
+  "lines":{
+    "hello":["Can I sit here?"],"name":["Camén. Right here."],"tap":["Right there."],
+    "doubleTap":["Again!"],"tickle":["That’s my ticklish spot!"],"angry":["A little space, please."],
+    "work":["I’ll stay with you."],"waiting":["Over here. {chat} needs you."],
+    "done":["We did it!"],"error":["Oh. Let’s try again."],"wake":["Is it breakfast time?"],
+    "nap":["I’ll sleep here."],"bye":["See you after my nap."],"grab":["Up we go!"],
+    "fling":["Whee!"],"shake":["Easy!"],"ouch":["Oof!"],"dizzy":["Which way is up?"],
+    "dance":["One paw, then the other."],"eat":["Mmm. My favorite."]
+  },
+  "motion":{"bob":0.34,"breathe":0.48,"tilt":0.12,"squash":0.12,"shadow":0.22,"spin":false,"size":1},
+  "events":{"special":[{"frame":53,"say":"Prrrr…","fx":"hearts","count":2}],"attention":[{"frame":3,"fx":"stars","count":2}]},
+  "moves":{
+    "wave":"headBump","happy":"slowBlink","love":"headBump","surprised":"grab","angry":"annoyed",
+    "look":["look","knead","headBump","tailTalk","slowBlink","beg","groom","stretch","loaf","turnAway"]
+  }
+}

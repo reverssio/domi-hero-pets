@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/store.schema.json",
+  "id": "domi-camen",
+  "name": "Camén",
+  "version": "1.0.0",
+  "authors": [{"name": "reverssio","github": "reverssio"}],
+  "license": "CC-BY-NC-4.0",
+  "description": "Camén would press his cheek into your hand and wait for a few strokes. Then came a tiny nip. That was his way of saying he was hungry.",
+  "emoji": "🐾",
+  "tags": ["cat", "tabby", "companion"],
+  "animated_preview": true
+}
