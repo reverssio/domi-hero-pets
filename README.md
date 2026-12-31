@@ -37,4 +37,4 @@ See [the author guide](FORMAT.md) for drawing sizes, speech, animation names and
 
 ## Credits and reuse
 
-The original artwork and dialogue in each pack use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors in the pet's `store.json`, link to its source and the license, and mention any changes. [Credits](CREDITS.md) covers the store format and the scope of the license.
+Each pack lists its license in `store.json`. Camén’s original artwork, animation and dialogue use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for noncommercial use with credit. The other heroes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors in the pet's `store.json`, link to its source and the license, and mention any changes. [Credits](CREDITS.md) covers the store format and the scope of the license.

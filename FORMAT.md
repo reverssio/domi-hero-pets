@@ -27,6 +27,8 @@ Use lowercase letters, digits and single hyphens. Begin the ID with `domi-` and 
 
 ## Store listing
 
+Use `CC-BY-NC-4.0` only for `domi-camen`. Every other ID requires `CC-BY-4.0`. The build checks the listing and pack against this rule.
+
 Write `store.json` with your actual author credit. The [listing schema](schema/store.schema.json) accepts descriptions up to 300 characters. The tools fill in the link to this pet's folder.
 
 ```json

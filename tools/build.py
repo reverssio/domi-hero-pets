@@ -39,7 +39,8 @@ def metadata(pet):
     check(len(pid) <= 40 and re.fullmatch(r"domi-[a-z0-9]+(?:-[a-z0-9]+)*", pid),
           f"invalid folder name {pid}")
     data = json.loads((pet / "store.json").read_bytes())
-    check(data["id"] == pid and data["license"] == "CC-BY-4.0", "check id and license")
+    required_license = "CC-BY-NC-4.0" if pid == "domi-camen" else "CC-BY-4.0"
+    check(data["id"] == pid and data["license"] == required_license, f"{pid} requires {required_license}")
     check(re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", data["version"]), "expected a version like 1.0.0")
     check(text(data["name"], 40) and text(data["description"], 300), "check name or description length")
     check(data["authors"] and isinstance(data["authors"], list), "supply an author")
